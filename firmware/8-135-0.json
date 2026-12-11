@@ -4,6 +4,16 @@
     "release_pages": "https://enterprise.dji.com/cn/o4-ground-station/downloads",
     "firmwares": [
         {
+            "product_version": "19.01.02.50",
+            "file_name": "O4GroupSation_19.01.02.50.zip",
+            "file_size": 315241476,
+            "md5": "30f5bc18bfb780840c98b7e94e61c015",
+            "file_url": "https://terra-1-g.djicdn.com/cbcd35598c6a46819472eb8801a4c29e/Offline%20firmware/DOCK4/V19.1.2/O4GroupSation_19.01.02.50.zip",
+            "release_date": "2026-12-10",
+            "release_notes": "1. 提升雨雪天气下的飞行安全性。\r\n2. 修复司空2私有版的已知问题。请更新至官网发布的最新版本，并配套使用。\r\n3.修复部分已知问题。",
+            "can_downgrade": true
+        },
+        {
             "product_version": "19.01.00.58",
             "file_name": "O4GroupSation_19.01.00.58_pro.zip",
             "file_size": 313125156,

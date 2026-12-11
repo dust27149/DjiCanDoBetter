@@ -4,6 +4,16 @@
     "release_pages": "https://enterprise.dji.com/cn/dock-4/downloads",
     "firmwares": [
         {
+            "product_version": "19.01.02.02",
+            "file_name": "M5TD_19.01.02.02_pro.zip",
+            "file_size": 1163835668,
+            "md5": "73189a00d22f989ad6d466ef89c60211",
+            "file_url": "https://terra-1-g.djicdn.com/cbcd35598c6a46819472eb8801a4c29e/Offline%20firmware/DOCK4/V19.1.2/M5TD_19.01.02.02_pro.zip",
+            "release_date": "2026-12-10",
+            "release_notes": "1. 提升雨雪天气下的飞行安全性。\r\n2. 修复司空2私有版的已知问题。请更新至官网发布的最新版本，并配套使用。\r\n3.修复部分已知问题。",
+            "can_downgrade": true
+        },
+        {
             "product_version": "19.01.00.07",
             "file_name": "M5TD_19.01.00.07_pro.zip",
             "file_size": 1163684564,
