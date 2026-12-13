@@ -6,7 +6,9 @@
     "pt": "Erro do IMU. Reinicie o dispositivo. Entre em contato com o Suporte DJI caso os problemas persistirem",
     "ja": "IMUエラー。機器を再起動してください。問題が解決しない場合は、DJIサポートに連絡してください",
     "en": "IMU error. Restart device. Contact DJI Support if issue persists",
+    "it": "Errore IMU. Riavvia il dispositivo. Contatta l'assistenza DJI se il problema persiste",
     "fr": "Erreur de l’IMU. Redémarrez l’appareil. Contactez le service client DJI si le problème persiste",
+    "pl": "Błąd IMU. Ponownie uruchom urządzenie. Jeśli problem będzie się powtarzał, skontaktuj się z działem pomocy technicznej DJI",
     "es": "Error de IMU. Reinicie el dispositivo. Si el problema persiste, póngase en contacto con la Asistencia técnica de DJI",
     "zh": "IMU 异常，请重启设备，如果设备仍上报此告警，请联系大疆售后"
   },
@@ -17,7 +19,9 @@
     "pt": "Erro na saída do tacômetro. Reinicie dispositivo. Entre em contato com seu revendedor local ou Suporte DJI se o problema persistir",
     "ja": "タコメーター出力エラー。機器を再起動してください。問題が解決しない場合は、お近くの代理店またはDJIサポートにご連絡ください",
     "en": "Tachometer output error. Restart device. Contact local dealer or DJI Support if issue persists",
+    "it": "Errore uscita tachimetro. Riavvia il dispositivo. Contatta il rivenditore locale o l'assistenza DJI se il problema persiste",
     "fr": "Erreur de sortie du tachymètre. Redémarrez l’appareil. Contactez votre revendeur local ou le service client DJI si le problème persiste",
+    "pl": "Błąd danych wyjściowych tachometru. Uruchom ponownie urządzenie. Jeśli problem będzie się powtarzał, skontaktuj się z lokalnym dealerem lub DJI Support.",
     "es": "Error de salida del tacómetro. Reinicie el dispositivo. Si el problema persiste, póngase en contacto con el distribuidor local o la Asistencia técnica de DJI",
     "zh": "角速度计输出异常，请重启设备，若仍存在该问题，请联系就近代理商或大疆售后服务"
   },
@@ -28,7 +32,9 @@
     "pt": "Erro do IMU. Reinicie o dispositivo. Entre em contato com o Suporte DJI caso os problemas persistirem",
     "ja": "IMUエラー。機器を再起動してください。問題が解決しない場合は、DJIサポートに連絡してください",
     "en": "IMU error. Restart device. Contact DJI Support if issue persists",
+    "it": "Errore IMU. Riavvia il dispositivo. Contatta l'assistenza DJI se il problema persiste",
     "fr": "Erreur de l’IMU. Redémarrez l’appareil. Contactez le service client DJI si le problème persiste",
+    "pl": "Błąd IMU. Ponownie uruchom urządzenie. Jeśli problem będzie się powtarzał, skontaktuj się z działem pomocy technicznej DJI",
     "es": "Error de IMU. Reinicie el dispositivo. Si el problema persiste, póngase en contacto con la Asistencia técnica de DJI",
     "zh": "IMU 异常，请重启设备，如果设备仍上报此告警，请联系大疆售后"
   },
@@ -39,7 +45,9 @@
     "pt": "1. Use o dispositivo após a vibração parar\n2. Reinicie o dispositivo se o aviso persistir",
     "ja": "1. 振動が停止してから機器を使用してください。\n2. 警告が続く場合は、機器を再起動してください",
     "en": "1. Use device after vibration stops\n2. Restart device if warning persists",
+    "it": "1. Usa il dispositivo dopo l'arresto delle vibrazioni\n2. Riavvia il dispositivo se l'avviso persiste",
     "fr": "1. Utilisez l’appareil après l’arrêt des vibrations cessées\n2. Redémarrez l’appareil si l’avertissement persiste",
+    "pl": "1. Użyj urządzenia po ustaniu wibracji.\n2. Uruchom ponownie urządzenie, jeśli ostrzeżenie nadal się pojawia.",
     "es": "1. Use el dispositivo una vez que se detenga la vibración\n2. Reinicie el dispositivo si la advertencia persiste",
     "zh": "1、请在震动消除后再使用设备\n2、若持续提示，请重启设备"
   },
@@ -50,7 +58,9 @@
     "pt": "A cintilação ionosférica começou na área atual. A precisão de posicionamento pode ser afetada. Voe com cautela",
     "ja": "現在のエリアで電離層シンチレーションが発生しています。測位精度が影響を受ける可能性があります。慎重に飛行してください",
     "en": "Ionospheric scintillation has begun in current area. Positioning accuracy may be affected. Fly with caution",
+    "it": "Nell'area attuale è iniziata la scintillazione ionosferica. La precisione di posizionamento potrebbe essere compromessa. Vola con cautela",
     "fr": "La scintillation ionosphérique a commencé dans la zone actuelle. La précision du positionnement peut être affectée. Pilotez avec précaution",
+    "pl": "Rozpoczęła się scyntylacja jonosferyczna w aktualnym obszarze. Dokładność pozycjonowania może być ograniczona. Leć ostrożnie.",
     "es": "El centelleo ionosférico ha comenzado en el área actual. La precisión del posicionamiento puede verse afectada. Vuele con precaución",
     "zh": "当前地区电离层开始闪烁，可能影响定位精度，请谨慎飞行。"
   },
@@ -61,7 +71,9 @@
     "pt": "Verifique se o dispositivo de carregamento está funcionando corretamente ou reinicie o dispositivo. Entre em contato com o revendedor local se o problema persistir",
     "ja": "充電機器が正常に動作していることを確認するか、機器を再起動してください。問題が解決しない場合は、最寄りの代理店に連絡してください",
     "en": "Check if charging device is working properly or restart device. Contact local dealer if issue persists",
+    "it": "Controlla se il dispositivo di ricarica funziona correttamente oppure riavvia il dispositivo. Contatta il rivenditore locale se il problema persiste",
     "fr": "Vérifiez si le dispositif de charge fonctionne correctement ou redémarrez l’appareil. Contactez votre revendeur local si le problème persiste",
+    "pl": "Sprawdź, czy urządzenie ładujące działa prawidłowo lub uruchom urządzenie ponownie. Jeśli problem będzie się powtarzał, skontaktuj się z lokalnym sprzedawcą.",
     "es": "Compruebe si el dispositivo de carga está funcionando correctamente o reinicie el dispositivo. Si el problema persiste, póngase en contacto con el distribuidor local",
     "zh": "请检查充电设备是否正常或重启设备，若仍存在该问题，请联系大疆代理商"
   },
@@ -94,7 +106,9 @@
     "pt": "Desconecte e reconecte o dispositivo de carregamento. Entre em contato com seu revendedor local ou Suporte DJI se o problema persistir",
     "ja": "充電機器を切断して再接続してください。問題が解決しない場合は、最寄りの代理店またはDJIサポートに連絡してください",
     "en": "Disconnect and reconnect charging device. Contact local dealer or DJI Support if issue persists",
+    "it": "Scollega e ricollega il dispositivo di ricarica. Contatta il rivenditore locale o l'assistenza DJI se il problema persiste",
     "fr": "Déconnectez et reconnectez le dispositif de charge. Contactez votre revendeur local ou le service client DJI si le problème persiste",
+    "pl": "Odłącz i ponownie połącz urządzenie ładujące. Jeśli problem będzie się powtarzał, skontaktuj się z lokalnym sprzedawcą lub pomocą techniczną DJI.",
     "es": "Desconecte y vuelva a conectar el dispositivo de carga. Si el problema persiste, póngase en contacto con el distribuidor local o la Asistencia técnica de DJI",
     "zh": "请断开充电设备后重新连接，若仍存在该问题，请联系就近代理商或大疆售后服务"
   },
@@ -105,7 +119,9 @@
     "pt": "Reinicie o dispositivo e tente novamente. Entre em contato com seu revendedor local ou Suporte DJI se o problema persistir",
     "ja": "機器を再起動して、やり直してください。問題が解決しない場合は、最寄りの代理店またはDJIサポートに連絡してください",
     "en": "Restart device and try again. Contact local dealer or DJI Support if issue persists",
+    "it": "Riavvia il dispositivo e riprova. Contatta il rivenditore locale o l'assistenza DJI se il problema persiste",
     "fr": "Redémarrez l’appareil et réessayez. Contactez votre revendeur local ou le service client DJI si le problème persiste",
+    "pl": "Uruchom ponownie urządzenie i spróbuj jeszcze raz. Jeśli problem będzie się powtarzał, skontaktuj się z lokalnym sprzedawcą lub pomocą techniczną DJI.",
     "es": "Reinicie el dispositivo e inténtelo de nuevo. Si el problema persiste, póngase en contacto con el distribuidor local o la Asistencia técnica de DJI",
     "zh": "请尝试重启设备，若重启后仍存在问题，请联系大疆代理商或大疆售后服务"
   },
@@ -116,7 +132,9 @@
     "pt": "Bateria superaquecida. Aguarde que a temperatura volte ao normal antes de usar",
     "ja": "バッテリーが過熱しています。常温に戻るまで待ってからご使用ください",
     "en": "Battery overheated. Wait for temperature to return to normal before use",
+    "it": "Batteria surriscaldata. Attendi che la temperatura torni normale prima dell'uso",
     "fr": "Batterie surchauffée. Attendez que la température revienne à la normale avant utilisation",
+    "pl": "Akumulator przegrzał się. Przed użyciem poczekaj, aż temperatura wróci do normy.",
     "es": "Batería sobrecalentada. Espere a que la temperatura vuelva a la normalidad antes de usarla",
     "zh": "设备电池温度过高，请待电池冷却到常温后再使用"
   },
@@ -127,7 +145,9 @@
     "pt": "Bateria superaquecida. Aguarde que a temperatura volte ao normal antes de usar",
     "ja": "バッテリーが過熱しています。常温に戻るまで待ってからご使用ください",
     "en": "Battery overheated. Wait for temperature to return to normal before use",
+    "it": "Batteria surriscaldata. Attendi che la temperatura torni normale prima dell'uso",
     "fr": "Batterie surchauffée. Attendez que la température revienne à la normale avant utilisation",
+    "pl": "Akumulator przegrzał się. Przed użyciem poczekaj, aż temperatura wróci do normy.",
     "es": "Batería sobrecalentada. Espere a que la temperatura vuelva a la normalidad antes de usarla",
     "zh": "设备电池温度过高，请待电池冷却到常温后再使用"
   },
@@ -138,7 +158,9 @@
     "pt": "Não é possível descarregar o dispositivo. Temperatura da bateria muito baixa. Conecte a um adaptador PD com potência superior a 65 W ou a um adaptador PoE com potência superior a 50 W",
     "ja": "機器が放電できません。バッテリー温度が低すぎます。65 W以上のPDアダプターまたは50 W以上のPoEアダプターに接続してください",
     "en": "Device unable to discharge. Battery temperature too low. Connect to PD adapter of more than 65W power or PoE adapter of more than 50W power",
+    "it": "Il dispositivo non riesce a scaricarsi. Temperatura della batteria troppo bassa. Collega un adattatore PD con potenza superiore a 65W o un adattatore PoE con potenza superiore a 50W",
     "fr": "L’appareil ne peut pas se décharger. Température de la batterie trop basse. Branchez un adaptateur PD de plus de 65 W ou un adaptateur PoE de plus de 50 W",
+    "pl": "Urządzenie nie może się rozładować. Temperatura akumulatora jest za niska. Podłącz adapter PD o mocy ponad 65 W lub adapter PoE o mocy ponad 50 W.",
     "es": "Dispositivo incapaz de descargar. Temperatura de la batería demasiado baja. Conéctelo a un adaptador PD de más de 65 W de potencia o a un adaptador PoE de más de 50 W de potencia",
     "zh": "设备电池温度过低，电池无法放电。您可以接入 65W 以上的 PD 适配器或 50W 以上的POE电源供电"
   },
@@ -149,7 +171,9 @@
     "pt": "Substitua por um adaptador PD de mais de 65 W ou um adaptador PoE de mais de 50 W para garantir o uso adequado.",
     "ja": "正常にご使用いただくために、65 W以上のPDアダプターまたは50 W以上のPoEアダプターに交換してください",
     "en": "Replace with a PD adapter of more than 65W or PoE adapter of more than 50W to ensure proper use",
+    "it": "Sostituiscilo con un adattatore PD da più di 65W o un adattatore PoE da più di 50W per garantire il corretto utilizzo",
     "fr": "Remplacez par un adaptateur PD de plus de 65 W ou un adaptateur PoE de plus de 50 W pour garantir une utilisation correcte.",
+    "pl": "Zamień na adapter PD o mocy ponad 65 W lub adapter PoE o mocy ponad 50 W, aby umożliwić prawidłowe użytkowanie",
     "es": "Sustitúyalo por un adaptador PD de más de 65 W de potencia o un adaptador PoE de más de 50 W de potencia para garantizar un uso adecuado",
     "zh": "请更换 65W 以上的 PD 适配器或 50W 以上的 PoE 电源供电，以确保设备正常工作"
   },
@@ -160,7 +184,9 @@
     "pt": "Substitua por um adaptador PD com potência superior a 65 W ou um adaptador PoE com potência superior a 50 W para garantir que o dispositivo possa operar em ambientes com temperaturas abaixo de -20 °C",
     "ja": "温度が−20 °C未満の環境で機器が動作できるようにするため、65 W以上のPDアダプターまたは50 W以上のPoEアダプターに交換してください",
     "en": "Replace with a PD adapter of more than 65W power or PoE adapter of more than 50W power to make sure device can operate in environment with temperature below -20° C",
+    "it": "Sostituiscilo con un adattatore PD con potenza superiore a 65W o un adattatore PoE con potenza superiore a 50W per assicurare che il dispositivo possa operare in ambienti con temperatura inferiore a -20° C",
     "fr": "Remplacez par un adaptateur PD de plus de 65 W ou un adaptateur PoE de plus de 50 W pour vous assurer que l’appareil peut fonctionner dans un environnement avec une température inférieure à -20 °C",
+    "pl": "Zastąp obecny adapter adapterem PD o mocy ponad 65 W lub adapterem PoE o mocy ponad 50 W, aby urządzenie mogło działać w środowisku o temperaturze poniżej -20 °C.",
     "es": "Sustitúyalo por un adaptador PD de más de 65 W de potencia o un adaptador PoE de más de 50 W de potencia para asegurarse de que el dispositivo pueda funcionar en un entorno con una temperatura inferior a -20 °C",
     "zh": "请更换 65W 以上的 PD 适配器或 50W 以上的POE电源供电，以确保设备可以支持设备在-20度以下环境工作。"
   },
@@ -171,7 +197,9 @@
     "pt": "Substitua por um injetor PoE com potência de 50 W ou superior para alimentação",
     "ja": "電源供給用に、50W以上の出力を持つPoEインジェクターに交換してください（%alarmid）",
     "en": "Replace with PoE injector with power of 50W or higher for power supply",
+    "it": "Sostituiscilo con un injector PoE con potenza di 50W o superiore per l'alimentazione",
     "fr": "전력 공급을 위해 50W 이상의 PoE 인젝터로 교체하세요(%alarmid)",
+    "pl": "Wymień na injektor PoE o mocy 50 W lub wyższej w celu zasilania",
     "es": "Replace with PoE injector with power of 50W or higher for power supply",
     "zh": "更换功率大于等于50W的POE电源适配器供电"
   },
@@ -182,7 +210,9 @@
     "pt": "Substituir por um injetor PoE com potência de 50 W ou superior permite que o dispositivo funcione em ambientes abaixo de -20°C",
     "ja": "50 W以上のPoE電源アダプターに交換すると、-20℃未満の環境でも機器が動作するようになります。",
     "en": "Replacing with a PoE power adapter of 50 W or higher enables the device to operate in environments below -20°C.",
+    "it": "La sostituzione con un adattatore di alimentazione PoE da 50 W o superiore consente al dispositivo di operare in ambienti sotto -20°C.",
     "fr": "Le remplacement par un adaptateur secteur PoE de 50 W ou plus permet à l&#39;appareil de fonctionner dans des environnements inférieurs à -20 °C.",
+    "pl": "Wymiana na injektor PoE o mocy 50 W lub wyższej umożliwi pracę urządzenia w temperaturze poniżej -20°C",
     "es": "Reemplazarlo con un adaptador de corriente PoE de 50 W o superior permite que el dispositivo funcione en entornos con temperaturas inferiores a -20 °C.",
     "zh": "更换功率大于等于50W的POE电源适配器可以支持设备在-20度以下环境工作"
   },
@@ -193,7 +223,9 @@
     "pt": "Use outra fonte de alimentação POE",
     "ja": "別のPOE電源に交換して給電してください",
     "en": "Please replace with another POE power source",
+    "it": "Sostituisci con un'altra sorgente di alimentazione PoE",
     "fr": "Veuillez utiliser une autre source d’alimentation POE",
+    "pl": "Użyj innego źródła zasilania POE",
     "es": "Utilice otra fuente de alimentación POE",
     "zh": "请更换其他POE电源进行供电"
   },
@@ -204,7 +236,9 @@
     "pt": "Dispositivo desligado",
     "ja": "機器の電源がオフになりました",
     "en": "Device powered off",
+    "it": "Dispositivo spento",
     "fr": "Appareil éteint",
+    "pl": "Urządzenie wyłączone przyciskiem",
     "es": "Dispositivo apagado",
     "zh": "设备已按键关机"
   },
@@ -216,6 +250,7 @@
     "ja": "機器が再起動しました",
     "en": "Device restarted",
     "fr": "Appareil redémarré",
+    "pl": "Urządzenie uruchomiono ponownie",
     "es": "Dispositivo reiniciado",
     "zh": "设备已重启"
   },
@@ -226,7 +261,9 @@
     "pt": "Reinicie o dispositivo. Se uma atualização de firmware estiver em andamento, aguarde até que a atualização seja concluída antes de reiniciar o dispositivo. Entre em contato com o Suporte DJI se o problema persistir",
     "ja": "機器を再起動してください。ファームウェアの更新が進行中の場合は、更新が完了するまで待ってから機器を再起動してください。問題が解決しない場合は、DJIサポートにお問い合わせください",
     "en": "Restart device. If firmware update is in progress, wait until update is completed before restarting device. Contact DJI Support if issue persists",
+    "it": "Riavvia il dispositivo. Se è in corso un aggiornamento firmware, attendi il completamento dell'aggiornamento prima di riavviare il dispositivo. Contatta l'assistenza DJI se il problema persiste",
     "fr": "Redémarrez l’appareil. Si une mise à jour du firmware est en cours, attendez que la mise à jour soit terminée avant de redémarrer l’appareil. Contactez le service client DJI si le problème persiste",
+    "pl": "Uruchom urządzenie ponownie. Jeśli trwa aktualizacja oprogramowania układowego, poczekaj na zakończenie procesu, a następnie ponownie uruchom urządzenie. Jeśli problem będzie się powtarzał, skontaktuj się z pomocą techniczną DJI.",
     "es": "Reinicie el dispositivo. Si la actualización del firmware está en curso, espere hasta que se complete antes de reiniciar el dispositivo. Si el problema persiste, póngase en contacto con la Asistencia técnica de DJI",
     "zh": "请尝试重启设备，若设备在升级，请等升级完成后重启设备，若仍存在该问题，请联系大疆售后"
   },
@@ -237,7 +274,9 @@
     "pt": "Dispositivo movido. Aguarde até que o dispositivo esteja parado e calibre a localização do dispositivo antes de realizar a tarefa.",
     "ja": "機器が移動しました。機器が静止するまで待機し、タスク実行前に機器の位置をキャリブレーションしてください",
     "en": "Device moved. Wait until device is stationary and calibrate device location before task performance",
+    "it": "Dispositivo spostato. Attendi che il dispositivo sia fermo e calibra la posizione del dispositivo prima di eseguire l'attività",
     "fr": "L’appareil a bougé. Attendez que l’appareil soit immobile et étalonnez la position de l’appareil avant l’exécution de la tâche",
+    "pl": "Urządzenie przesunęło się. Poczekaj, aż urządzenie się ustabilizuje, a następnie skalibruj jego położenie przed wykonaniem zadania",
     "es": "El dispositivo se ha movido. Espere hasta que el dispositivo esté estacionario y calibre la ubicación del dispositivo antes de realizar la tarea",
     "zh": "检测到设备发生移动，请等待设备停止移动并完成位置标定后再进行作业"
   },
@@ -248,7 +287,9 @@
     "pt": "Erro na busca de sinal de satélite RTK da estação de retransmissão. Verifique se há obstrução do sinal e utilize o dispositivo em uma área com sinal de satélite forte",
     "ja": "リレーステーションRTK衛星信号検索エラー。信号が遮断されていないことを確認し、衛星信号が強い場所で機器を使用してください",
     "en": "Relay station RTK satellite signal searching error. Check for signal obstruction and use device in area with strong satellite signal",
+    "it": "Errore di ricerca del segnale satellitare RTK della stazione relè. Verifica la presenza di ostacoli al segnale e usa il dispositivo in un'area con segnale satellitare forte",
     "fr": "Erreur de recherche du signal satellite RTK de la station de relais. Vérifiez s’il y a une obstruction du signal et utilisez l’appareil dans une zone avec un signal satellite fort.",
+    "pl": "Błąd wyszukiwania sygnału satelitarnego RTK stacji przekaźnikowej. Sprawdź, czy nie występują zakłócenia sygnału i używaj urządzenia w miejscu o silnym sygnale satelitarnym",
     "es": "Error de búsqueda de señal de satélite RTK de la estación repetidora. Compruebe si la señal está obstruida y use el dispositivo en un área con una señal de satélite fuerte",
     "zh": "中继站 RTK 搜星异常，请检查信号是否有遮挡，并在搜星信号良好位置使用设备"
   },
@@ -259,7 +300,9 @@
     "pt": "Dispositivo movido ou sinal de satélite fraco. Recomenda-se mover o dispositivo para um local com melhor sinal de satélite e calibrar novamente",
     "ja": "機器が移動したか、衛星信号が弱くなっています。衛星信号が良好な場所に機器を移動して、再度キャリブレーションすることを推奨します",
     "en": "Device moved or satellite signal weak. It is recommended to move the device to a location with better satellite signal and calibrate again",
+    "it": "Dispositivo spostato o segnale satellitare debole. Si consiglia di spostare il dispositivo in una posizione con segnale satellitare migliore e calibrare di nuovo",
     "fr": "Appareil déplacé ou signal satellite faible. Il est recommandé de déplacer l’appareil vers un emplacement avec un meilleur signal satellite et d’étalonner à nouveau",
+    "pl": "Urządzenie zostało przesunięte lub sygnał satelitarny jest słaby. Zaleca się przenieść urządzenie w miejsce z lepszym sygnałem satelitarnym i ponownie przeprowadzić kalibrację.",
     "es": "Dispositivo movido o señal de satélite débil. Se recomienda mover el dispositivo a una ubicación con mejor señal de satélite y volver a calibrarlo",
     "zh": "设备发生了移动，或当前环境搜星信号较差，建议将设备移至搜星信号良好位置重新标定"
   },
@@ -270,7 +313,9 @@
     "pt": "Falha ao iniciar o posicionamento do dispositivo. Sinal de satélite fraco. Realize o procedimento novamente em uma área com sinal de satélite forte",
     "ja": "機器の測位を開始できませんでした。衛星信号が弱くなっています。衛星信号が強い場所で再展開してください",
     "en": "Failed to initiate device positioning. Satellite signal weak. Redeploy in area with strong satellite signal",
+    "it": "Avvio del posizionamento del dispositivo non riuscito. Segnale satellitare debole. Riposiziona il dispositivo in un'area con segnale satellitare forte",
     "fr": "Échec de l’initialisation du positionnement de l’appareil. Signal satellite faible. Redéployez dans une zone avec un signal satellite fort",
+    "pl": "Nie udało się zainicjować pozycjonowania urządzenia. Słaby sygnał satelitarny. Wdróż ponownie w miejscu o silnym sygnale satelitarnym.",
     "es": "No se pudo iniciar el posicionamiento del dispositivo. Señal de satélite débil. Vuelva a desplegarlo en un área con señal de satélite fuerte",
     "zh": "当前环境搜星质量较差，设备无法完成初始化定位，请将设备移动至搜星信号良好位置重新部署"
   },
@@ -281,7 +326,9 @@
     "pt": "Use o dispositivo dentro da faixa de ângulo recomendada",
     "ja": "推奨される角度範囲内で機器を使用してください",
     "en": "Use device within recommended angle range",
+    "it": "Usa il dispositivo entro l'intervallo di angolo consigliato",
     "fr": "Utilisez l’appareil dans la plage d’angle recommandée",
+    "pl": "Używaj urządzenia w zalecanym zakresie kątów",
     "es": "Use el dispositivo dentro del rango de ángulos recomendados",
     "zh": "请在推荐角度范围内使用设备"
   },
@@ -292,7 +339,9 @@
     "pt": "Verifique se a configuração da altura da haste está correta. Agite o dispositivo novamente quando a ponta da haste estiver parada",
     "ja": "ポール高設定が正しいか確認してください。ポール先端が静止している状態で、機器を再度振ってください",
     "en": "Check if pole height setting is correct. Shake device again when pole tip is stationary",
+    "it": "Controlla se l'impostazione dell'altezza dell'asta è corretta. Scuoti di nuovo il dispositivo quando la punta dell'asta è ferma",
     "fr": "Vérifiez si le réglage de la hauteur du poteau est correct. Secouez à nouveau l’appareil lorsque la pointe du poteau est immobile",
+    "pl": "Sprawdź, czy ustawienie wysokości słupa jest prawidłowe. Potrząśnij urządzeniem ponownie, gdy końcówka słupa będzie nieruchoma.",
     "es": "Compruebe si la configuración de la altura del poste es correcta. Vuelva a agitar el dispositivo cuando la punta del poste esté estacionaria",
     "zh": "请检查杆高参数设置是否正确，并在杆尖静止情况下重新摇晃设备"
   },
@@ -303,7 +352,9 @@
     "pt": "Verifique a conexão de rede. Use o dispositivo quando o sinal estiver estável",
     "ja": "ネットワーク接続を確認してください。信号が安定しているときに機器を使用してください",
     "en": "Check network connection. Use device when signal is stable",
+    "it": "Controlla la connessione di rete. Usa il dispositivo quando il segnale è stabile",
     "fr": "Vérifiez la connexion réseau. Utilisez l’appareil lorsque le signal est stable",
+    "pl": "Sprawdź połączenie sieciowe. Używaj urządzenia, gdy sygnał jest stabilny.",
     "es": "Compruebe la conexión de red. Use el dispositivo cuando la señal sea estable",
     "zh": "请检查网络连接情况，确保在信号质量稳定的情况下使用设备"
   },
@@ -314,7 +365,9 @@
     "pt": "Certifique-se de que não haja obstruções entre o dock/estação terrestre e a estação de retransmissão",
     "ja": "ドック／地上ステーションとリレーステーションの間に障害物がないことを確認してください",
     "en": "Make sure there are no obstructions between dock/ground station and relay station",
+    "it": "Assicurati che non vi siano ostacoli tra Dock/stazione a terra e stazione relay",
     "fr": "Assurez-vous qu’il n’y a aucun obstacle entre le dock/la station au sol et la station relais.",
+    "pl": "Upewnij się, że między stacją dokującą/naziemną a przekaźnikową nie ma żadnych przeszkód",
     "es": "Asegúrese de que no haya obstrucciones entre el dock/estación en tierra y la estación repetidora",
     "zh": "请确保机场/地面站和中继站之间无遮挡"
   },
@@ -325,7 +378,9 @@
     "pt": "Voe com cuidado. Verifique se a distância entre a aeronave e a estação de retransmissão não está muito grande. Certifique-se de que não há obstruções entre a estação de retransmissão e a aeronave",
     "ja": "慎重に飛行してください。機体とリレーステーション間の距離が離れすぎていないか確認してください。リレーステーションと機体間に障害物がないことを確認してください",
     "en": "Fly with caution. Check if distance between aircraft and relay station is too far. Make sure there are no obstructions between relay station and aircraft",
+    "it": "Vola con cautela. Controlla se la distanza tra aeromobile e stazione relay è eccessiva. Assicurati che non vi siano ostacoli tra stazione relay e aeromobile",
     "fr": "Pilotez avec précaution. Vérifiez si la distance entre l’appareil et la station relais n’est pas trop grande. Assurez-vous qu’aucun obstacle ne se trouve entre la station relais et l’appareil.",
+    "pl": "Leć ostrożnie. Sprawdź, czy odległość między dronem a stacją przekaźnikową nie jest za duża. Upewnij się, że nie ma między nimi żadnych przeszkód.",
     "es": "Vuele con precaución. Compruebe si la distancia entre la aeronave y la estación repetidora es demasiado grande. Asegúrese de que no haya obstrucciones entre la estación repetidora y la aeronave",
     "zh": "请谨慎飞行，可检查飞行器是否与中继站距离过远，确保中继站和飞行器之间无遮挡"
   },
@@ -336,7 +391,9 @@
     "pt": "Interferência forte do sinal no local da estação de retransmissão. Voe com cuidado",
     "ja": "リレーステーションの現在位置で強い信号干渉があります。慎重に飛行してください",
     "en": "Strong signal interference at relay station location. Fly with caution",
+    "it": "Forte interferenza del segnale nella posizione della stazione relay. Vola con cautela",
     "fr": "Fortes interférences de signal à la position de la station relais. Pilotez avec précaution.",
+    "pl": "Silne zakłócenia sygnału w lokalizacji stacji przekaźnikowej. Leć ostrożnie.",
     "es": "Interferencia de señal fuerte en la ubicación de la estación repetidora. Vuele con precaución",
     "zh": "中继站所在位置信号干扰较强，请注意飞行安全"
   },
@@ -347,7 +404,9 @@
     "pt": "Você pode coordenar com o usuário que assumiu a estação de retransmissão. Se não quiser que sua conexão seja assumida, desative a opção Permitir Assumir em Manutenção do Dispositivo > Depuração Remota.",
     "ja": "リレーステーションを引き継いだユーザーと連携できます。接続を引き継がせたくない場合は、[機器メンテナンス] > [リモートデバッグ]で[引き継ぎを許可]を無効にしてください",
     "en": "You can coordinate with user who has taken over relay station. If you do not want your connection to be taken over, disable Allow Takeover under Device Maintenance > Remote Debugging",
+    "it": "Puoi coordinarti con l'utente che ha preso il controllo della stazione relay. Se non vuoi che la tua connessione venga presa in carico, disabilita Consenti subentro in Manutenzione dispositivo > Debug remoto",
     "fr": "Vous pouvez vous coordonner avec l’utilisateur qui a pris le contrôle de la station relais. Si vous ne souhaitez pas que l’on prenne la main sur votre connexion, désactivez Autoriser la prise de contrôle sous Maintenance de l’appareil > Débogage à distance",
+    "pl": "Możesz skoordynować działania z użytkownikiem, który przejął stację przekaźnikową. Jeśli nie chcesz, aby Twoje połączenie zostało przejęte, wyłącz opcję Zezwól na przejęcie w menu Konserwacja urządzenia > Zdalne debugowanie",
     "es": "Puede coordinarse con el usuario que ha tomado el control de la estación repetidora. Si no desea que su conexión sea tomada, desactive Permitir toma de control en Mantenimiento del dispositivo > Depuración remota",
     "zh": "您可与抢占连接的用户协商中继站的使用。若您不希望连接被占用，请关闭设备运维 > 远程调试中的「允许抢占」功能"
   },
@@ -358,7 +417,9 @@
     "pt": "Dispositivo desconectado com frequência. Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "機器が頻繁に切断されます。機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Device disconnected frequently. Restart device or update device firmware to latest version and try again",
+    "it": "Il dispositivo si disconnette frequentemente. Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Appareil déconnecté fréquemment. Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Urządzenie często się rozłącza. Uruchom je ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Dispositivo desconectado frecuentemente. Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "设备中断频率过高，请重启设备或升级最新固件后再试"
   },
@@ -369,7 +430,9 @@
     "pt": "Não foi possível ler o armazenamento interno. Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "内部ストレージを読み取れません。機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Unable to read internal storage. Restart device or update device firmware to latest version and try again",
+    "it": "Impossibile leggere la memoria interna. Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Impossible de lire le stockage interne. Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Nie można odczytać pamięci wewnętrznej. Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "No se puede leer el almacenamiento interno. Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "无法读取设备内存，请重启设备或升级最新固件后再试"
   },
@@ -380,7 +443,9 @@
     "pt": "CPU sobrecarregada. Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "CPUが過負荷状態です。機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "CPU overloaded. Restart device or update device firmware to latest version and try again",
+    "it": "CPU sovraccarica. Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Processeur surchargé. Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Procesor jest przeciążony. Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "CPU sobrecargada. Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "系统 CPU 负载过高，请重启设备或升级最新固件后再试"
   },
@@ -391,7 +456,9 @@
     "pt": "Armazenamento insuficiente. Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "ストレージ容量が不足しています。機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Insufficient storage. Restart device or update device firmware to latest version and try again",
+    "it": "Spazio di archiviazione insufficiente. Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Stockage insuffisant. Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Za mało miejsca. Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Almacenamiento insuficiente. Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "系统内存不足，请重启设备或升级最新固件后再试"
   },
@@ -402,7 +469,9 @@
     "pt": "Armazenamento interno extremamente baixo. Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "内部ストレージの空き容量が極度に少なくなっています。機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Internal storage critically low. Restart device or update device firmware to latest version and try again",
+    "it": "Spazio di archiviazione interno critico. Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Stockage interne dangereusement faible. Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Pojemność pamięci wewnętrznej jest krytycznie niska. Uruchom ponownie urządzenie lub zaktualizuj oprogramowanie układowe urządzenia do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Almacenamiento interno críticamente bajo. Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "系统内存严重不足，请重启设备或升级最新固件后再试"
   },
@@ -413,7 +482,9 @@
     "pt": "Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Restart device or update device firmware to latest version and try again",
+    "it": "Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "请重启设备或升级最新固件后再试"
   },
@@ -424,7 +495,9 @@
     "pt": "Erro de processamento do dispositivo. Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "機器の処理エラー。機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Device process error. Restart device or update device firmware to latest version and try again",
+    "it": "Errore di processo del dispositivo. Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Erreur de processus de l’appareil. Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Błąd procesu urządzenia. Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Error de proceso del dispositivo. Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "设备进程异常，请重启设备或升级最新固件后再试"
   },
@@ -435,7 +508,9 @@
     "pt": "Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Restart device or update device firmware to latest version and try again",
+    "it": "Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "请重启设备或升级最新固件后再试"
   },
@@ -446,7 +521,9 @@
     "pt": "Reinicie o dispositivo ou atualize o firmware do dispositivo para a versão mais recente e tente novamente",
     "ja": "機器を再起動するか、機器のファームウェアを最新バージョンに更新して、やり直してください",
     "en": "Restart device or update device firmware to latest version and try again",
+    "it": "Riavvia il dispositivo o aggiorna il firmware del dispositivo alla versione più recente e riprova",
     "fr": "Redémarrez l’appareil ou mettez à jour le firmware de l’appareil vers la dernière version et réessayez",
+    "pl": "Uruchom urządzenie ponownie lub zaktualizuj oprogramowanie układowe do najnowszej wersji i spróbuj jeszcze raz.",
     "es": "Reinicie el dispositivo o actualice su firmware a la versión más reciente e inténtelo de nuevo",
     "zh": "请重启设备或升级最新固件后再试"
   },
@@ -457,7 +534,9 @@
     "pt": "Consulte o manual do dispositivo ou entre em contato com o Suporte DJI para soluções detalhadas",
     "ja": "解決策の詳細については、機器のマニュアルを参照するか、DJIサポートまでお問い合わせください",
     "en": "Refer to device manual or contact DJI Support for detailed solutions",
+    "it": "Consulta il manuale del dispositivo o contatta l'assistenza DJI per soluzioni dettagliate",
     "fr": "Veuillez consulter le manuel de l’appareil ou contacter le service client DJI pour obtenir des solutions détaillées.",
+    "pl": "Zapoznaj się z instrukcją obsługi urządzenia lub skontaktuj się z pomocą techniczną DJI, aby uzyskać szczegółowe rozwiązania",
     "es": "Consulte el manual del dispositivo o póngase en contacto con la asistencia técnica de DJI para obtener soluciones detalladas",
     "zh": "详细处理方案请参考设备说明书或联系大疆售后服务"
   },
@@ -468,7 +547,9 @@
     "pt": "Desligue a estação repetidora até que a temperatura volte ao normal",
     "ja": "温度が正常に戻るまでリレーステーションの電源を切ってください",
     "en": "Power off relay station until temperature returns to normal",
+    "it": "Spegni la stazione relè finché la temperatura non torna normale",
     "fr": "Éteindre la station relais jusqu’à ce que la température redevienne normale",
+    "pl": "Wyłącz stację przekaźnikową, aż temperatura wróci do normy",
     "es": "Apaga la estación repetidora hasta que la temperatura vuelva a la normalidad",
     "zh": "请关闭中继至恢复正常温度"
   },
@@ -479,7 +560,9 @@
     "pt": "Desligue o relé e aguarde até que a temperatura volte ao normal",
     "ja": "リレーの電源を切り、温度が正常に戻るまでお待ちください",
     "en": "Power off relay and wait until temperature returns to normal",
+    "it": "Spegni il relè e attendi che la temperatura torni normale",
     "fr": "Éteignez le relais et attendez que la température redevienne normale",
+    "pl": "Wyłącz przekaźnik i poczekaj, aż temperatura wróci do normy",
     "es": "Apague el repetidor y espere hasta que la temperatura vuelva a la normalidad",
     "zh": "请关闭中继至恢复正常温度"
   },
@@ -490,7 +573,9 @@
     "pt": "A cintilação ionosférica começou na área atual. A precisão de posicionamento pode ser afetada. Voe com cautela",
     "ja": "現在のエリアで電離層シンチレーションが発生しています。測位精度が影響を受ける可能性があります。慎重に飛行してください",
     "en": "Ionospheric scintillation has begun in current area. Positioning accuracy may be affected. Fly with caution",
+    "it": "Nell'area attuale è iniziata la scintillazione ionosferica. La precisione di posizionamento potrebbe essere compromessa. Vola con cautela",
     "fr": "La scintillation ionosphérique a commencé dans la zone actuelle. La précision du positionnement peut être affectée. Pilotez avec précaution",
+    "pl": "Rozpoczęła się scyntylacja jonosferyczna w aktualnym obszarze. Dokładność pozycjonowania może być ograniczona. Leć ostrożnie.",
     "es": "El centelleo ionosférico ha comenzado en el área actual. La precisión del posicionamiento puede verse afectada. Vuele con precaución",
     "zh": "当前地区电离层开始闪烁，可能影响定位精度，请谨慎飞行。"
   },
@@ -501,7 +586,9 @@
     "pt": "Erro da UMI",
     "ja": "IMUエラー",
     "en": "IMU error",
+    "it": "Errore IMU",
     "fr": "Erreur IMU",
+    "pl": "Błąd IMU",
     "es": "Error de IMU",
     "zh": "IMU 异常"
   },
@@ -512,7 +599,9 @@
     "pt": "Erro de UMI (%alarmid). Reinicie o dispositivo",
     "ja": "IMUエラー(%alarmid)。機器を再起動してください",
     "en": "IMU error (%alarmid). Restart device",
+    "it": "Errore IMU (%alarmid). Riavvia il dispositivo",
     "fr": "Erreur IMU (%alarmid). Redémarrez l’appareil",
+    "pl": "Błąd IMU (%alarmid). Uruchom ponownie urządzenie.",
     "es": "Error de IMU (%alarmid). Reinicie el dispositivo",
     "zh": "IMU异常（%alarmid），请重启设备"
   },
@@ -523,7 +612,9 @@
     "pt": "Erro da UMI",
     "ja": "IMUエラー",
     "en": "IMU error",
+    "it": "Errore IMU",
     "fr": "Erreur IMU",
+    "pl": "Błąd IMU",
     "es": "Error de IMU",
     "zh": "IMU 异常"
   },
@@ -534,7 +625,9 @@
     "pt": "A precisão da medição pode ser afetada. Vibração anormal detectada",
     "ja": "測定精度に影響が出る可能性があります。異常な振動が検出されました",
     "en": "Measurement accuracy may be affected. Abnormal vibration detected",
+    "it": "La precisione della misurazione potrebbe essere compromessa. Rilevata vibrazione anomala",
     "fr": "La précision des mesures peut être affectée. Vibration anormale détectée",
+    "pl": "Dokładność pomiaru może być obniżona. Wykryto nieprawidłowe wibracje.",
     "es": "La precisión de la medición puede verse afectada. Vibración anormal detectada",
     "zh": "检测到设备异常震动，测量精度可能变差"
   },
@@ -545,7 +638,9 @@
     "pt": "Há cintilação ionosférica na área atual. Voe com cautela.",
     "ja": "現在のエリアで電離層シンチレーションが発生しています。慎重に飛行してください",
     "en": "There is ionospheric scintillation in current area. Fly with caution",
+    "it": "È presente scintillazione ionosferica nell'area corrente. Vola con cautela",
     "fr": "Il y a une scintillation ionosphérique dans la zone actuelle. Pilotez avec précaution",
+    "pl": "W aktualnym obszarze występuje scyntylacja jonosferyczna. Leć ostrożnie.",
     "es": "Hay centelleo ionosférico en el área actual. Vuele con precaución",
     "zh": "当前地区电离层闪烁，请谨慎飞行"
   },
@@ -556,7 +651,9 @@
     "pt": "Tensão da bateria do dispositivo muito alta",
     "ja": "機器バッテリーの電圧が高すぎます",
     "en": "Device battery voltage too high",
+    "it": "Tensione batteria del dispositivo troppo alta",
     "fr": "Tension de la batterie de l’appareil trop élevée",
+    "pl": "Napięcie akumulatora urządzenia jest za wysokie",
     "es": "Voltaje de la batería del dispositivo demasiado alto",
     "zh": "设备电池电压过高"
   },
@@ -567,7 +664,9 @@
     "pt": "Carregue o dispositivo imediatamente. Nível da bateria abaixo de 20%",
     "ja": "機器をすぐに充電してください。バッテリー残量が20%未満です",
     "en": "Charge device promptly. Battery level lower than 20%",
+    "it": "Carica tempestivamente il dispositivo. Livello batteria inferiore al 20%",
     "fr": "Chargez l’appareil rapidement. Niveau de batterie inférieur à 20 %",
+    "pl": "Naładuj urządzenie jak najszybciej. Poziom naładowania akumulatora jest niższy niż 20%.",
     "es": "Cargue el dispositivo de inmediato. Nivel de la batería inferior al 20 %",
     "zh": "请及时给设备电池充电，设备电池电量已低于20%"
   },
@@ -578,7 +677,9 @@
     "pt": "Carregue o dispositivo imediatamente. Nível da bateria abaixo de 10%",
     "ja": "機器をすぐに充電してください。バッテリー残量が10%未満です",
     "en": "Charge device promptly. Battery level lower than 10%",
+    "it": "Carica tempestivamente il dispositivo. Livello batteria inferiore al 10%",
     "fr": "Chargez l’appareil rapidement. Niveau de batterie inférieur à 10 %",
+    "pl": "Naładuj urządzenie jak najszybciej. Poziom naładowania akumulatora jest niższy niż 10%.",
     "es": "Cargue el dispositivo de inmediato. Nivel de la batería inferior al 10 %",
     "zh": "请及时给设备电池充电，设备电池电量已低于10%"
   },
@@ -589,7 +690,9 @@
     "pt": "Sobrecorrente na bateria do dispositivo durante o carregamento",
     "ja": "充電中の機器バッテリー過電流。",
     "en": "Device battery overcurrent during charging",
+    "it": "Sovracorrente della batteria del dispositivo durante la ricarica",
     "fr": "Surintensité de la batterie de l’appareil pendant la charge",
+    "pl": "Przetężenie akumulatora urządzenia podczas ładowania",
     "es": "Sobrecorriente de la batería del dispositivo durante la carga",
     "zh": "设备电池充电过流"
   },
@@ -600,7 +703,9 @@
     "pt": "Sobrecorrente na bateria do dispositivo durante a descarga",
     "ja": "放電中の機器バッテリー過電流。",
     "en": "Device battery overcurrent during discharge",
+    "it": "Sovracorrente della batteria del dispositivo durante la scarica",
     "fr": "Surintensité de la batterie de l’appareil pendant la décharge",
+    "pl": "Przetężenie akumulatora urządzenia podczas rozładowywania",
     "es": "Sobrecorriente de la batería del dispositivo durante la descarga",
     "zh": "设备电池放电过流"
   },
@@ -611,7 +716,9 @@
     "pt": "Temperatura da bateria do dispositivo alta",
     "ja": "機器のバッテリー温度が高くなっています",
     "en": "Device battery temperature high",
+    "it": "Temperatura batteria del dispositivo alta",
     "fr": "Température élevée de la batterie de l’appareil",
+    "pl": "Temperatura akumulatora urządzenia jest zbyt wysoka",
     "es": "Temperatura alta de la batería del dispositivo",
     "zh": "设备电池温度较高"
   },
@@ -622,7 +729,9 @@
     "pt": "Temperatura da bateria do dispositivo alta demais",
     "ja": "機器のバッテリー温度が高すぎます",
     "en": "Device battery temperature too high",
+    "it": "Temperatura batteria del dispositivo troppo alta",
     "fr": "Température de la batterie de l'appareil trop élevée",
+    "pl": "Temperatura akumulatora urządzenia zbyt wysoka",
     "es": "Temperatura de la batería del dispositivo demasiado alta",
     "zh": "设备电池温度过高"
   },
@@ -633,7 +742,9 @@
     "pt": "Temperatura da bateria do dispositivo baixa demais",
     "ja": "機器のバッテリー温度が低すぎます",
     "en": "Device battery temperature too low",
+    "it": "Temperatura batteria del dispositivo troppo bassa",
     "fr": "Température de la batterie de l’appareil trop basse",
+    "pl": "Temperatura akumulatora urządzenia zbyt niska",
     "es": "Temperatura de la batería del dispositivo demasiado baja",
     "zh": "设备电池温度过低"
   },
@@ -644,7 +755,9 @@
     "pt": "O dispositivo não está funcionando corretamente. A potência do adaptador PoE conectado é inferior a 25 W ou pode ser uma fonte PoE fora do padrão.",
     "ja": "機器が正常に動作できません。接続されているPoEアダプターの電力が25 W未満であるか、非標準のPoE電源である可能性があります",
     "en": "Device unable to work properly. Power of the connected PoE adapter is less than 25 W, or it may be a non-standard PoE power supply",
+    "it": "Il dispositivo non riesce a funzionare correttamente. La potenza dell'adattatore PoE collegato è inferiore a 25 W oppure potrebbe trattarsi di un'alimentazione PoE non standard",
     "fr": "L’appareil ne peut pas fonctionner correctement. La puissance de l’adaptateur PoE connecté est inférieure à 25 W, ou il peut s’agir d’une alimentation PoE non standard",
+    "pl": "Urządzenie nie działa prawidłowo. Moc podłączonego adaptera PoE jest niższa niż 25 W lub może to być niestandardowy zasilacz PoE.",
     "es": "El dispositivo no puede funcionar correctamente. La potencia del adaptador PoE conectado es inferior a 25 W, o puede ser una fuente de alimentación PoE no estándar",
     "zh": "接入的 PoE 电源适配器功率低于 25W，或可能为非标 PoE 电源，设备无法正常工作"
   },
@@ -655,7 +768,9 @@
     "pt": "Potência do adaptador de energia conectado muito baixa. Não é possível operar em ambientes com temperatura abaixo de -20 °C",
     "ja": "接続されているアダプターの電力が低すぎます。温度が-20°C未満の環境では動作できません",
     "en": "Power of connected adapter too low. Unable to operate in environment with temperature below -20° C",
+    "it": "Potenza dell'adattatore collegato troppo bassa. Impossibile operare in ambienti con temperatura inferiore a -20° C",
     "fr": "Puissance de l’adaptateur connecté trop faible. Impossible de fonctionner dans un environnement avec une température inférieure à -20 °C",
+    "pl": "Moc podłączonej ładowarki jest za niska. Działanie w temperaturze poniżej -20°C nie jest możliwe.",
     "es": "Potencia del adaptador conectado demasiado baja. No puede funcionar en un entorno con una temperatura inferior a -20° C",
     "zh": "当前插入的适配器功率过低，不支持设备在低于-20度环境下工作。"
   },
@@ -666,7 +781,9 @@
     "pt": "A potência do injetor PoE é muito baixa ou pode ser um injetor PoE não padrão",
     "ja": "PoEインジェクターの電力が低すぎるか、または非標準のPoEインジェクターである可能性があります",
     "en": "PoE injector power too low, or may be non-standard PoE injector",
+    "it": "Potenza dell'injector PoE troppo bassa o injector PoE non standard",
     "fr": "PoE 인젝터의 전력이 너무 낮거나 비표준 PoE 인젝터일 수 있습니다",
+    "pl": "Zbyt niska moc injektora PoE lub może to być niestandardowy injektor PoE",
     "es": "PoE injector power too low, or may be non-standard PoE injector",
     "zh": "POE电源适配器功率过低，或可能为非标POE电源"
   },
@@ -677,7 +794,9 @@
     "pt": "A potência do adaptador conectado atualmente é muito baixa. O dispositivo não suporta operação em ambientes abaixo de -20°C",
     "ja": "接続されたアダプターの出力が低すぎます。機器は-20℃未満の環境での動作に対応していません。",
     "en": "The power of the connected adapter is too low. The device does not support operation in environments below -20°C.",
+    "it": "La potenza dell'adattatore collegato è troppo bassa. Il dispositivo non supporta il funzionamento in ambienti sotto -20°C.",
     "fr": "La puissance de l&#39;adaptateur connecté est trop faible. L&#39;appareil ne prend pas en charge le fonctionnement dans des environnements inférieurs à -20 °C.",
+    "pl": "Moc aktualnie podłączonego zasilacza jest zbyt niska. Urządzenie nie obsługuje pracy w temperaturze poniżej -20°C",
     "es": "La potencia del adaptador conectado es demasiado baja. El dispositivo no admite el funcionamiento en entornos con temperaturas inferiores a -20 °C.",
     "zh": "当前插入的适配器功率过低，设备不支持在低于-20度环境下工作"
   },
@@ -688,7 +807,9 @@
     "pt": "A tensão do adaptador de energia POE atual é muito baixa",
     "ja": "現在のPOE電源アダプターの電圧が低すぎます",
     "en": "Current POE power adapter voltage is too low",
+    "it": "La tensione attuale dell'adattatore PoE è troppo bassa",
     "fr": "La tension de l’adaptateur secteur POE actuel est trop faible",
+    "pl": "Napięcie aktualnego zasilacza POE jest zbyt niskie",
     "es": "El voltaje del adaptador de corriente POE actual es demasiado bajo",
     "zh": "当前POE电源适配器电压过低"
   },
@@ -699,7 +820,9 @@
     "pt": "Dispositivo desligado",
     "ja": "機器の電源がオフになりました",
     "en": "Device powered off",
+    "it": "Dispositivo spento",
     "fr": "Appareil éteint",
+    "pl": "Urządzenie wyłączone przyciskiem",
     "es": "Dispositivo apagado",
     "zh": "设备已按键关机"
   },
@@ -711,6 +834,7 @@
     "ja": "機器が再起動しました",
     "en": "Device restarted",
     "fr": "Appareil redémarré",
+    "pl": "Urządzenie uruchomiono ponownie",
     "es": "Dispositivo reiniciado",
     "zh": "设备已重启"
   },
@@ -721,7 +845,9 @@
     "pt": "Estação retransmissora desconectada",
     "ja": "リレーステーションが切断されました",
     "en": "Relay station disconnected",
+    "it": "Stazione relè disconnessa",
     "fr": "Station de relais déconnectée",
+    "pl": "Stacja przekaźnikowa rozłączyła się",
     "es": "Estación repetidora desconectada",
     "zh": "中继站断开连接"
   },
@@ -732,7 +858,9 @@
     "pt": "Dispositivo movido. Operar com cautela",
     "ja": "機器が移動しました。慎重に操作してください",
     "en": "Device moved. Operate with caution",
+    "it": "Dispositivo spostato. Prestare attenzione",
     "fr": "Appareil déplacé. Faites preuve de prudence",
+    "pl": "Urządzenie przesunęło się. Zachowaj ostrożność podczas obsługi.",
     "es": "Dispositivo movido. Opere con precaución",
     "zh": "检测到设备发生移动，请谨慎操作"
   },
@@ -743,7 +871,9 @@
     "pt": "Erro na busca do sinal de satélite RTK da estação repetidora",
     "ja": "リレーステーションRTK衛星信号検索エラー",
     "en": "Relay station RTK satellite signal searching error",
+    "it": "Errore di ricerca del segnale satellitare RTK della stazione relay",
     "fr": "Erreur de recherche du signal satellite RTK de la station relais",
+    "pl": "Błąd wyszukiwania sygnału satelitarnego RTK w stacji przekaźnikowej",
     "es": "Error de búsqueda de señal de satélite RTK de la estación repetidora",
     "zh": "中继站 RTK 搜星异常"
   },
@@ -754,7 +884,9 @@
     "pt": "A posição de inicialização do dispositivo está muito distante da última posição calibrada",
     "ja": "機器の初期化位置が最終キャリブレーション位置から離れすぎています",
     "en": "Initialization position of device is too far from last calibrated position",
+    "it": "La posizione di inizializzazione del dispositivo è troppo distante dall'ultima posizione calibrata",
     "fr": "La position d’initialisation de l’appareil est trop éloignée de la dernière position étalonnée",
+    "pl": "Pozycja początkowa urządzenia jest zbyt oddalona od ostatniej skalibrowanej pozycji",
     "es": "La posición de iniciación del dispositivo está demasiado lejos de la última posición calibrada",
     "zh": "设备初始化位置与上次标定位置距离过远"
   },
@@ -765,7 +897,9 @@
     "pt": "Falha ao inicializar a localização de posicionamento do dispositivo",
     "ja": "機器の測位位置の初期化に失敗しました",
     "en": "Failed to initialize device positioning location",
+    "it": "Inizializzazione della posizione del dispositivo non riuscita",
     "fr": "Échec de l’initialisation de la position de l’appareil",
+    "pl": "Nie udało się zainicjować lokalizacji pozycjonowania urządzenia",
     "es": "No se pudo iniciar la ubicación de posicionamiento del dispositivo",
     "zh": "设备定位位置初始化失败"
   },
@@ -776,7 +910,9 @@
     "pt": "Precisão de medição afetada. Ângulo de inclinação do dispositivo muito grande",
     "ja": "測定精度が影響を受けています。機器の傾斜角が大きすぎます",
     "en": "Measurement accuracy affected. Device tilt angle too large",
+    "it": "Precisione della misurazione compromessa. Angolo di inclinazione del dispositivo troppo ampio",
     "fr": "Précision des mesures affectée. Angle d’inclinaison de l’appareil trop grand",
+    "pl": "Dokładność pomiaru została zakłócona. Kąt nachylenia urządzenia jest za duży.",
     "es": "La precisión de la medición está afectada. El ángulo de inclinación del dispositivo es demasiado grande",
     "zh": "打点设备倾斜角度过大，测量精度变差"
   },
@@ -787,7 +923,9 @@
     "pt": "A configuração da altura da haste do dispositivo está incorreta, ou a ponta da haste não está estável ao tremer",
     "ja": "機器のポール高設定が正しくないか、または振ったときにポール先端が静止していません",
     "en": "Pole height setting of device is incorrect, or pole tip is not stationary when shaking",
+    "it": "L'impostazione dell'altezza del palo del dispositivo non è corretta oppure la punta del palo non è ferma durante lo scuotimento",
     "fr": "Le réglage de la hauteur du poteau de l’appareil est incorrect, ou la pointe du poteau n’est pas immobile lors de l’agitation",
+    "pl": "Ustawienie wysokości słupa urządzenia jest nieprawidłowe lub końcówka słupa porusza się podczas potrząsania.",
     "es": "La configuración de la altura del poste del dispositivo es incorrecta o la punta del poste no está estacionaria al agitarla",
     "zh": "打点设备杆高设置异常或摇晃时杆尖未静止"
   },
@@ -798,7 +936,9 @@
     "pt": "Precisão de medição afetada. Latência de RTK de rede detectada",
     "ja": "測定精度が影響を受けています。RTKの遅延が検出されました",
     "en": "Measurement accuracy affected. Network RTK latency detected",
+    "it": "Precisione della misurazione compromessa. Rilevata latenza RTK di rete",
     "fr": "Précision des mesures affectée. Latence RTK détectée",
+    "pl": "Dokładność pomiaru spadła. Wykryto opóźnienie sieci RTK.",
     "es": "Precisión de la medición afectada. Se ha detectado latencia de RTK",
     "zh": "打点设备网络RTK数据接收延迟，测量精度变差"
   },
@@ -809,7 +949,9 @@
     "pt": "Sinal de transmissão fraco entre o dock/estação terrestre e a estação de retransmissão",
     "ja": "ドック／地上ステーションとリレーステーション間の通信信号が微弱です",
     "en": "Weak transmission signal between dock/ground station and relay station",
+    "it": "Segnale di trasmissione debole tra Dock/stazione di terra e stazione relay",
     "fr": "Signal de transmission faible entre la station d’accueil/station au sol et la station de relais",
+    "pl": "Słaby sygnał transmisji między stacją dokującą/naziemną a przekaźnikową",
     "es": "Señal de transmisión débil entre el dock/estación en tierra y la estación repetidora",
     "zh": "机场/地面站和中继站之间图传信号弱"
   },
@@ -820,7 +962,9 @@
     "pt": "Sinal de transmissão fraco entre a aeronave e a estação de retransmissão",
     "ja": "機体とリレーステーション間の通信信号が微弱です",
     "en": "Weak transmission signal between aircraft and relay station",
+    "it": "Segnale di trasmissione debole tra aeromobile e stazione relay",
     "fr": "Signal de transmission faible entre l’appareil et la station relais",
+    "pl": "Słaby sygnał transmisji między dronem a stacją przekaźnikową",
     "es": "Señal de transmisión débil entre la aeronave y la estación repetidora",
     "zh": "中继站和飞行器之间图传信号弱"
   },
@@ -831,7 +975,9 @@
     "pt": "Interferência forte do sinal no local da estação de retransmissão. Voe com cuidado",
     "ja": "リレーステーションの現在位置で強い電波干渉があります。慎重に飛行してください",
     "en": "Strong signal interference in relay station location. Fly with caution",
+    "it": "Forte interferenza del segnale nella posizione della stazione relay. Vola con cautela",
     "fr": "Fortes interférences de signal à la position de la station de relais. Pilotez avec précaution.",
+    "pl": "Silne zakłócenia sygnału w lokalizacji stacji przekaźnikowej. Leć ostrożnie.",
     "es": "Interferencia de señal fuerte en la ubicación de la estación repetidora. Vuele con precaución",
     "zh": "中继站所在位置信号干扰较强，请注意飞行安全"
   },
@@ -842,7 +988,9 @@
     "pt": "Estação de retransmissão conectada por outro usuário. Conexão com o dock/dock interrompida",
     "ja": "他のユーザーによってリレーステーションが接続されました。ドック／地上ステーションとの接続が中断されました",
     "en": "Relay station connected by another user. Connection to dock/ground station interrupted",
+    "it": "La stazione relay è stata connessa da un altro utente. Connessione al Dock/stazione di terra interrotta",
     "fr": "La station relais est connectée par un autre utilisateur. La connexion au dock/à la station au sol est interrompue.",
+    "pl": "Inny użytkownik połączył się ze stacją przekaźnikową. Połączenie ze stacją dokującą/bazową zostało przerwane.",
     "es": "Estación repetidora conectada por otro usuario. Conexión con el dock/estación en tierra interrumpida",
     "zh": "该中继站被其他用户抢占连接，导致中继站与机场/地面站的连接已断开"
   },
@@ -853,7 +1001,9 @@
     "pt": "Dispositivo instável. Dispositivo desconectado muitas vezes",
     "ja": "機器が不安定です。機器が切断された回数が多すぎます",
     "en": "Device unstable. Device disconnected too many times",
+    "it": "Dispositivo instabile. Il dispositivo si è disconnesso troppe volte",
     "fr": "Appareil instable. Appareil déconnecté trop de fois",
+    "pl": "Urządzenie jest niestabilne. Rozłączyło się zbyt wiele razy.",
     "es": "Dispositivo inestable. El dispositivo se ha desconectado demasiadas veces",
     "zh": "设备稳定性异常，设备断连频率过高"
   },
@@ -864,7 +1014,9 @@
     "pt": "Dispositivo instável. Não foi possível ler o armazenamento interno",
     "ja": "機器が不安定です。内部ストレージを読み取れません",
     "en": "Device unstable. Unable to read internal storage",
+    "it": "Dispositivo instabile. Impossibile leggere l'archiviazione interna",
     "fr": "Appareil instable. Impossible de lire le stockage interne",
+    "pl": "Urządzenie jest niestabilne. Nie można odczytać pamięci wewnętrznej.",
     "es": "Dispositivo inestable. No se puede leer el almacenamiento interno",
     "zh": "设备稳定性异常，无法读取设备内存"
   },
@@ -875,7 +1027,9 @@
     "pt": "Dispositivo instável. CPU sobrecarregada",
     "ja": "機器が不安定です。CPUが過負荷状態です",
     "en": "Device unstable. CPU overloaded",
+    "it": "Dispositivo instabile. CPU sovraccarica",
     "fr": "Appareil instable. CPU surchargé",
+    "pl": "Urządzenie jest niestabilne. Przeciążenie procesora.",
     "es": "Dispositivo inestable. CPU sobrecargada",
     "zh": "设备稳定性异常，系统 CPU 负载过高"
   },
@@ -886,7 +1040,9 @@
     "pt": "Dispositivo instável. Armazenamento insuficiente",
     "ja": "機器が不安定です。ストレージ容量が不足しています",
     "en": "Device unstable. Insufficient storage",
+    "it": "Dispositivo instabile. Spazio di archiviazione insufficiente",
     "fr": "Appareil instable. Stockage insuffisant",
+    "pl": "Urządzenie jest niestabilne. Za mało miejsca.",
     "es": "Dispositivo inestable. Almacenamiento insuficiente",
     "zh": "设备稳定性异常，系统内存不足"
   },
@@ -897,7 +1053,9 @@
     "pt": "Dispositivo instável. Armazenamento criticamente insuficiente",
     "ja": "機器が不安定です。ストレージが著しく不足しています",
     "en": "Device unstable. Critically insufficient storage",
+    "it": "Dispositivo instabile. Spazio di archiviazione gravemente insufficiente",
     "fr": "Appareil instable. Stockage gravement insuffisant",
+    "pl": "Urządzenie jest niestabilne. Krytycznie niska pojemność pamięci.",
     "es": "Dispositivo inestable. Almacenamiento críticamente insuficiente",
     "zh": "设备稳定性异常，系统内存严重不足"
   },
@@ -908,7 +1066,9 @@
     "pt": "Dispositivo instável",
     "ja": "機器が不安定です",
     "en": "Device unstable",
+    "it": "Dispositivo instabile",
     "fr": "Appareil instable",
+    "pl": "Urządzenie jest niestabilne",
     "es": "Dispositivo inestable",
     "zh": "设备稳定性异常"
   },
@@ -919,7 +1079,9 @@
     "pt": "Erro de processamento do dispositivo",
     "ja": "機器処理エラー",
     "en": "Device process error",
+    "it": "Errore di processo del dispositivo",
     "fr": "Erreur de traitement de l’appareil",
+    "pl": "Błąd procesu urządzenia",
     "es": "Error de proceso del dispositivo",
     "zh": "设备进程异常"
   },
@@ -930,7 +1092,9 @@
     "pt": "Dispositivo instável",
     "ja": "機器が不安定です",
     "en": "Device unstable",
+    "it": "Dispositivo instabile",
     "fr": "Appareil instable",
+    "pl": "Urządzenie jest niestabilne",
     "es": "Dispositivo inestable",
     "zh": "设备稳定性异常"
   },
@@ -941,7 +1105,9 @@
     "pt": "Dispositivo instável",
     "ja": "機器が不安定です",
     "en": "Device unstable",
+    "it": "Dispositivo instabile",
     "fr": "Appareil instable",
+    "pl": "Urządzenie jest niestabilne",
     "es": "Dispositivo inestable",
     "zh": "设备稳定性异常"
   },
@@ -952,7 +1118,9 @@
     "pt": "Erro de topologia do dispositivo. Verifique a topologia atual do dispositivo.",
     "ja": "機器のトポロジーエラー。現在の機器トポロジーを確認してください",
     "en": "Device topology error. Check current device topology",
+    "it": "Errore topologia dispositivo. Verifica la topologia attuale del dispositivo",
     "fr": "Erreur de topologie d'appareil. Vérifiez la topologie actuelle de l'appareil.",
+    "pl": "Błąd topologii urządzenia. Sprawdź obecną topologię urządzenia",
     "es": "Error de topología del dispositivo. Compruebe la topología actual del dispositivo",
     "zh": "设备拓扑异常，请检查当前设备拓扑"
   },
@@ -963,7 +1131,9 @@
     "pt": "Temperatura da estação de retransmissão muito alta",
     "ja": "リレーステーションの温度が高すぎます",
     "en": "Relay station temperature too high",
+    "it": "Temperatura della stazione relay troppo alta",
     "fr": "Température de la station relais trop élevée",
+    "pl": "Temperatura stacji przekaźnikowej jest zbyt wysoka",
     "es": "Temperatura de la estación repetidora demasiado alta",
     "zh": "中继过热"
   },
@@ -974,7 +1144,9 @@
     "pt": "Estação retransmissora superaquecida",
     "ja": "リレーが過熱しました",
     "en": "Relay overheated",
+    "it": "Relay surriscaldato",
     "fr": "Relais en surchauffe",
+    "pl": "Przekaźnik przegrzał się",
     "es": "Repetidor sobrecalentado",
     "zh": "中继过热"
   }

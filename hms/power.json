@@ -6,7 +6,9 @@
     "pt": "1. Aguarde o resfriamento da fonte de alimentação antes de retomar; 2. Se possível, coloque a fonte de alimentação em um local fresco e bem ventilado",
     "ja": "1．再開する前に、電源の温度が下がるまでお待ちください 2．可能であれば、電源を涼しく風通しの良い場所に設置してください",
     "en": "1. Wait for power supply to cool down before resuming; 2. If possible, place power supply in cool and well-ventilated area",
+    "it": "1. Attendi che l'alimentatore si raffreddi prima di riprendere; 2. Se possibile, posiziona l'alimentatore in un'area fresca e ben ventilata",
     "fr": "1. Attendez que l’alimentation refroidisse avant de reprendre ; 2. Si possible, placez l’alimentation dans un endroit frais et bien ventilé",
+    "pl": "1. Poczekaj, aż zasilacz ostygnie, zanim wznowisz pracę; 2. W miarę możliwości umieść zasilacz w chłodnym i dobrze wentylowanym miejscu",
     "es": "1. Espere a que la fuente de alimentación se enfríe antes de reanudar. 2. Si es posible, coloque la fuente de alimentación en un lugar fresco y bien ventilado",
     "zh": "1. 请等待电源降温后再恢复使用；2. 如条件允许，请将电源放置在阴凉通风处使用。"
   },
@@ -17,7 +19,9 @@
     "pt": "1. Remova os aparelhos que excedam a potência nominal (DJI Power 1000: 2.200 W; DJI Power 500: 1.000 W); 2. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente",
     "ja": "1．定格出力を超える機器は取り外してください（DJI Power 1000：2,200 W、DJI Power 500：1,000 W） 2．電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください",
     "en": "1. Remove appliances that exceed rated power (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Press and hold power button to power off, wait 30 seconds, then power on again",
+    "it": "1. Rimuovi gli apparecchi che superano la potenza nominale (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi",
     "fr": "1. Retirez les appareils dont la puissance dépasse la puissance nominale (DJI Power 1000 : 2 200 W ; DJI Power 500 : 1 000 W) ; 2. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez",
+    "pl": "1. Odłącz urządzenia, które przekraczają maksymalną moc znamionową (DJI Power 1000: 2 200 W; DJI Power 500: 1 000 W); 2. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie",
     "es": "1. Retire los aparatos que superen la potencia nominal (DJI Power 1000: 2200 W; DJI Power 500: 1000 W). 2. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo",
     "zh": "1. 移除超过额定功率的用电器（DJI Power 1000：2200W；DJI Power 500：1000W）；2. 长按电源键关机，等待30秒后重新开机。"
   },
@@ -28,7 +32,9 @@
     "pt": "1. Remova os aparelhos que excedam a potência nominal (DJI Power 1000: 2.200 W; DJI Power 500: 1.000 W); 2. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente",
     "ja": "1．定格出力を超える機器は取り外してください（DJI Power 1000：2,200 W、DJI Power 500：1,000 W） 2．電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください",
     "en": "1. Remove appliances that exceed rated power (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Press and hold power button to power off, wait 30 seconds, then power on again",
+    "it": "1. Rimuovi gli apparecchi che superano la potenza nominale (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi",
     "fr": "1. Retirez les appareils dont la puissance dépasse la puissance nominale (DJI Power 1000 : 2 200 W ; DJI Power 500 : 1 000 W) ; 2. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez",
+    "pl": "1. Odłącz urządzenia, które przekraczają maksymalną moc znamionową (DJI Power 1000: 2 200 W; DJI Power 500: 1 000 W); 2. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie",
     "es": "1. Retire los aparatos que superen la potencia nominal (DJI Power 1000: 2200 W; DJI Power 500: 1000 W). 2. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo",
     "zh": "1. 移除超过额定功率的用电器（DJI Power 1000：2200W；DJI Power 500：1000W）；2. 长按电源键关机，等待30秒后重新开机。"
   },
@@ -39,7 +45,9 @@
     "pt": "1. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. 電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 2. 問題が解決しない場合は、DJI サポートまでお問い合わせください",
     "en": "1. Press and hold power button to power off, wait 30 seconds, then power on again; 2. If issue persists, contact DJI Support",
+    "it": "1. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez ; 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 长按电源键关机，等待30秒后重新开机；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -50,7 +58,9 @@
     "pt": "1. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. 電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 2. 問題が解決しない場合は、DJI サポートまでお問い合わせください",
     "en": "1. Press and hold power button to power off, wait 30 seconds, then power on again; 2. If issue persists, contact DJI Support",
+    "it": "1. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez ; 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 长按电源键关机，等待30秒后重新开机；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -61,7 +71,9 @@
     "pt": "1. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. 電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 2. 問題が解決しない場合は、DJI サポートまでお問い合わせください",
     "en": "1. Press and hold power button to power off, wait 30 seconds, then power on again; 2. If issue persists, contact DJI Support",
+    "it": "1. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez ; 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 长按电源键关机，等待30秒后重新开机；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -72,7 +84,9 @@
     "pt": "1. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. 電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 2. 問題が解決しない場合は、DJI サポートまでお問い合わせください",
     "en": "1. Press and hold power button to power off, wait 30 seconds, then power on again; 2. If issue persists, contact DJI Support",
+    "it": "1. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez ; 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 长按电源键关机，等待30秒后重新开机；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -83,7 +97,9 @@
     "pt": "1. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. 電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 2. 問題が解決しない場合は、DJI サポートまでお問い合わせください",
     "en": "1. Press and hold power button to power off, wait 30 seconds, then power on again; 2. If issue persists, contact DJI Support",
+    "it": "1. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez ; 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 长按电源键关机，等待30秒后重新开机；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -94,7 +110,9 @@
     "pt": "1. Remova o dispositivo USB; 2. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e ligue novamente; 3. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1．USB機器を取り外してください 2．電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 3．問題が解決しない場合は、DJIサポートまでお問い合わせください",
     "en": "1. Remove USB device; 2. Press and hold power button to power off, wait 30 seconds, then power on again; 3. If issue persists, contact DJI Support",
+    "it": "1. Rimuovi il dispositivo USB; 2. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 3. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Retirez l’appareil USB ; 2. Appuyez longuement sur le bouton d’alimentation pour éteindre, attendez 30 secondes, puis rallumez ; 3. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Odłącz urządzenie USB; 2. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 3. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Retire el dispositivo USB. 2. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo. 3. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 移除USB负载；2. 长按电源键关机，等待30秒后重新开机；3. 若仍无法解决，请联系DJI技术支持。"
   },
@@ -105,7 +123,9 @@
     "pt": "1. Remova o dispositivo USB; 2. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e ligue novamente; 3. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1．USB機器を取り外してください 2．電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください 3．問題が解決しない場合は、DJIサポートまでお問い合わせください",
     "en": "1. Remove USB device; 2. Press and hold power button to power off, wait 30 seconds, then power on again; 3. If issue persists, contact DJI Support",
+    "it": "1. Rimuovi il dispositivo USB; 2. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 3. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Retirez l’appareil USB ; 2. Appuyez longuement sur le bouton d’alimentation pour éteindre, attendez 30 secondes, puis rallumez ; 3. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Odłącz urządzenie USB; 2. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie; 3. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Retire el dispositivo USB. 2. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo. 3. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 移除USB负载；2. 长按电源键关机，等待30秒后重新开机；3. 若仍无法解决，请联系DJI技术支持。"
   },
@@ -116,7 +136,9 @@
     "pt": "1. Reinicie a fonte de alimentação; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. 電源を再起動してください 2. 問題が解決しない場合は、DJIサポートまでお問い合わせください",
     "en": "1. Restart power; 2. If issue persists, contact DJI Support",
+    "it": "1. Riavvia l'alimentazione; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Redémarrez l’alimentation ; 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Uruchom ponownie zasilanie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Reinicie la alimentación. 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 重启电源；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -127,7 +149,9 @@
     "pt": "Use o DJI Assistant 2 para atualizar o firmware",
     "ja": "DJI Assistant 2を使用してファームウェアを更新してください",
     "en": "Use DJI Assistant 2 to update firmware",
+    "it": "Usa DJI Assistant 2 per aggiornare il firmware",
     "fr": "Utilisez DJI Assistant 2 pour mettre à jour le firmware",
+    "pl": "Za pomocą DJI Assistant 2 zaktualizuj oprogramowanie sprzętowe",
     "es": "Utilice DJI Assistant 2 para actualizar el firmware",
     "zh": "请使用DJI Assistant 2升级固件。"
   },
@@ -138,7 +162,9 @@
     "pt": "Use o DJI Assistant 2 para atualizar o firmware",
     "ja": "DJI Assistant 2を使用してファームウェアを更新してください",
     "en": "Use DJI Assistant 2 to update firmware",
+    "it": "Usa DJI Assistant 2 per aggiornare il firmware",
     "fr": "Utilisez DJI Assistant 2 pour mettre à jour le firmware",
+    "pl": "Za pomocą DJI Assistant 2 zaktualizuj oprogramowanie sprzętowe",
     "es": "Utilice DJI Assistant 2 para actualizar el firmware",
     "zh": "请使用DJI Assistant 2升级固件。"
   },
@@ -149,7 +175,9 @@
     "pt": "Tente atualizar o firmware. Se o problema persistir, entre em contato com o Suporte DJI.",
     "ja": "ファームウェアを更新してみてください。問題が解決しない場合は、DJI サポートまでお問い合わせください",
     "en": "Try updating firmware. If issue persists, contact DJI Support",
+    "it": "Prova ad aggiornare il firmware. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "Essayez de mettre à jour le firmware. Si le problème persiste, contactez le service client DJI",
+    "pl": "Spróbuj zaktualizować oprogramowanie sprzętowe. Jeśli problem będzie się powtarzał, skontaktuj się z pomocą techniczną DJI",
     "es": "Intente actualizar el firmware. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "请尝试升级固件，若无效请联系DJI技术支持。"
   },
@@ -160,7 +188,9 @@
     "pt": "Certifique-se de que o dispositivo esteja conectado de forma segura para manter o fornecimento contínuo de energia.",
     "ja": "機器が確実に接続されていることを確認し、安定した電源供給を維持してください",
     "en": "Make sure device is securely connected to maintain continuous power supply",
+    "it": "Assicurati che il dispositivo sia collegato saldamente per mantenere un'alimentazione continua",
     "fr": "Assurez-vous que l’appareil est correctement connecté pour garantir une alimentation électrique continue",
+    "pl": "Upewnij się, że urządzenie jest prawidłowo podłączone, aby zapewnić nieprzerwane zasilanie",
     "es": "Asegúrese de que el dispositivo esté conectado de forma segura para mantener el suministro continuo de energía",
     "zh": "请确保设备连接稳固，以便持续供电。"
   },
@@ -171,7 +201,9 @@
     "pt": "Carregue o dispositivo imediatamente para evitar impacto no uso",
     "ja": "使用に支障が出ないよう、機器を速やかに充電してください",
     "en": "Charge device promptly to avoid affecting use",
+    "it": "Carica tempestivamente il dispositivo per evitare effetti sull'uso",
     "fr": "Chargez l’appareil rapidement pour éviter d’affecter son utilisation",
+    "pl": "Naładuj urządzenie jak najszybciej, aby uniknąć zakłóceń w użytkowaniu",
     "es": "Cargue el dispositivo de inmediato para evitar afectar su uso",
     "zh": "请尽快为设备充电，以避免影响使用。"
   },
@@ -182,7 +214,9 @@
     "pt": "Verifique a conexão do dispositivo e o status da carga útil para garantir o uso adequado.",
     "ja": "機器の接続およびペイロードの状況を確認し、正常に使用できることを確認してください",
     "en": "Check device connection and payload status to ensure proper use",
+    "it": "Controlla la connessione del dispositivo e lo stato del payload per garantire il corretto utilizzo",
     "fr": "Vérifiez la connexion de l’appareil et l’état de la charge utile pour garantir une utilisation correcte",
+    "pl": "Sprawdź połączenie urządzenia i stan obciążenia, aby zapewnić prawidłowe działanie",
     "es": "Compruebe la conexión del dispositivo y el estado de la carga útil para garantizar el uso correcto",
     "zh": "请检查设备连接和负载情况，确保正常使用。"
   },
@@ -193,7 +227,9 @@
     "pt": "Nível de bateria baixo. Carregue o dispositivo imediatamente.",
     "ja": "バッテリー残量が低下しています。機器を速やかに充電してください",
     "en": "Low battery level. Charge device promptly",
+    "it": "Livello batteria basso. Carica tempestivamente il dispositivo",
     "fr": "Niveau de batterie faible. Rechargez l'appareil rapidement",
+    "pl": "Niski poziom naładowania akumulatora. Naładuj urządzenie niezwłocznie",
     "es": "Nivel de la batería bajo. Cargue el dispositivo de inmediato",
     "zh": "电源电量低，请尽快充电。"
   },
@@ -204,7 +240,9 @@
     "pt": "Conecte à rede elétrica para carregar. O nível da bateria será exibido após a carga completa.",
     "ja": "ACに接続して充電してください。フル充電になるとバッテリー残量が表示されます",
     "en": "Connect to AC for charging. Battery level returns after full charge",
+    "it": "Collega ad AC per la ricarica. Il livello batteria verrà ripristinato dopo la carica completa",
     "fr": "Connectez à l’alimentation secteur pour la recharge. Le niveau de batterie réapparaît après une charge complète",
+    "pl": "Podłącz do zasilania AC, aby naładować. Po pełnym naładowaniu poziom naładowania akumulatora wróci do normy",
     "es": "Conéctese a la CA para cargar. El nivel de la batería se restablece después de una carga completa",
     "zh": "请接入AC进行充电，待充满后电量恢复。"
   },
@@ -215,7 +253,9 @@
     "pt": "Desconectado da rede elétrica. Certifique-se de que a energia CA esteja conectada à rede elétrica e, em seguida, ative o modo de baixo consumo novamente.",
     "ja": "電力網から切断されました。ACが電力網に接続されていることを確認してから、低電力モードを再び有効にしてください",
     "en": "Disconnected from power grid. Make sure AC is connected to power grid, then enable Low Power mode again",
+    "it": "Disconnesso dalla rete elettrica. Assicurati che AC sia collegato alla rete elettrica, quindi abilita di nuovo la modalità Low Power",
     "fr": "Déconnecté du réseau électrique. Assurez-vous que l’alimentation secteur est connectée au réseau électrique, puis réactivez le mode basse consommation",
+    "pl": "Odłączono od sieci energetycznej. Upewnij się, że zasilanie AC jest podłączone do sieci, a następnie ponownie włącz tryb niskiego poboru mocy",
     "es": "Desconectado de la red eléctrica. Asegúrese de que la CA esté conectada a la red eléctrica y, a continuación, vuelva a activar el modo de bajo consumo",
     "zh": "已与电网断开，请确认AC接入电网后重新开启节能模式。"
   },
@@ -226,7 +266,9 @@
     "pt": "O modo de baixo consumo pode ser restaurado. Certifique-se de que a alimentação CA esteja conectada às redes elétricas e, em seguida, ative novamente.",
     "ja": "低電力モードを復元できます。ACが電力網に接続されていることを確認してから、再び有効にしてください",
     "en": "Low Power mode can be restored. Make sure AC is connected to grid, then enable again",
+    "it": "La modalità Low Power può essere ripristinata. Assicurati che AC sia collegato alla rete elettrica, quindi abilitala di nuovo",
     "fr": "Le mode basse consommation peut être rétabli. Assurez-vous que l’alimentation secteur est connectée au réseau, puis activez-le de nouveau",
+    "pl": "Tryb niskiego poboru można przywrócić. Upewnij się, że zasilanie AC jest podłączone do sieci, a następnie uruchom ponownie",
     "es": "El modo de bajo consumo se puede restablecer. Asegúrese de que la CA esté conectada a la red eléctrica y, después, vuelva a activarlo",
     "zh": "已检测到可恢复节能模式，请确认AC接入电网后重新开启。"
   },
@@ -237,7 +279,9 @@
     "pt": "Para carregar, use uma tomada elétrica que atenda ao padrão de voltagem de entrada do produto (220–240 V)",
     "ja": "製品の入力電圧規格（220～240 V）に適合した電源コンセントを使用して充電してください",
     "en": "Use power outlet that meets product input voltage standard (220–240 V) to charge",
+    "it": "Usa una presa di corrente conforme allo standard di tensione in ingresso del prodotto (220–240 V) per la ricarica",
     "fr": "Utilisez une prise courant conforme à la tension d'entrée du produit (220–240 V) pour la recharge",
+    "pl": "Użyj do ładowania gniazda zasilającego zgodnego ze standardem napięcia wejściowego produktu (220–240 V)",
     "es": "Utilice una toma de corriente que cumpla con el voltaje de entrada estándar del producto (220-240 V) para cargar",
     "zh": "请更换符合产品输入电压标准（220-240V）的市电接口进行充电。"
   },
@@ -248,7 +292,9 @@
     "pt": "Para carregar, use uma tomada elétrica que atenda ao padrão de voltagem de entrada do produto (220–240 V)",
     "ja": "製品の入力電圧規格（220～240 V）に適合した電源コンセントを使用して充電してください",
     "en": "Use power outlet that meets product input voltage standard (220–240 V) to charge",
+    "it": "Usa una presa di corrente conforme allo standard di tensione in ingresso del prodotto (220–240 V) per la ricarica",
     "fr": "Utilisez une prise courant conforme à la tension d'entrée du produit (220–240 V) pour la recharge",
+    "pl": "Użyj do ładowania gniazda zasilającego zgodnego ze standardem napięcia wejściowego produktu (220–240 V)",
     "es": "Utilice una toma de corriente que cumpla con el voltaje de entrada estándar del producto (220-240 V) para cargar",
     "zh": "请更换符合产品输入电压标准（220-240V）的市电接口进行充电。"
   },
@@ -259,7 +305,9 @@
     "pt": "1. Remova os aparelhos que excedam a potência nominal (DJI Power 1000: 2.200 W; DJI Power 500: 1.000 W); 2. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente",
     "ja": "1．定格出力を超える機器は取り外してください（DJI Power 1000：2,200 W、DJI Power 500：1,000 W） 2．電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください",
     "en": "1. Remove appliances that exceed rated power (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Press and hold power button to power off, wait 30 seconds, then power on again",
+    "it": "1. Rimuovi gli apparecchi che superano la potenza nominale (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi",
     "fr": "1. Retirez les appareils dont la puissance dépasse la puissance nominale (DJI Power 1000 : 2 200 W ; DJI Power 500 : 1 000 W) ; 2. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez",
+    "pl": "1. Odłącz urządzenia, które przekraczają maksymalną moc znamionową (DJI Power 1000: 2 200 W; DJI Power 500: 1 000 W); 2. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie",
     "es": "1. Retire los aparatos que superen la potencia nominal (DJI Power 1000: 2200 W; DJI Power 500: 1000 W). 2. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo",
     "zh": "1. 移除超过额定功率的用电器（DJI Power 1000：2200W；DJI Power 500：1000W）；2. 长按电源键关机，等待30秒后重新开机。"
   },
@@ -270,7 +318,9 @@
     "pt": "Para carregar, use uma tomada elétrica que atenda ao padrão de voltagem de entrada do produto (220–240 V)",
     "ja": "製品の入力電圧規格（220～240 V）に適合した電源コンセントを使用して充電してください",
     "en": "Use power outlet that meets product input voltage standard (220–240 V) to charge",
+    "it": "Usa una presa di corrente conforme allo standard di tensione in ingresso del prodotto (220–240 V) per la ricarica",
     "fr": "Utilisez une prise courant conforme à la tension d'entrée du produit (220–240 V) pour la recharge",
+    "pl": "Użyj do ładowania gniazda zasilającego zgodnego ze standardem napięcia wejściowego produktu (220–240 V)",
     "es": "Utilice una toma de corriente que cumpla con el voltaje de entrada estándar del producto (220-240 V) para cargar",
     "zh": "请更换符合产品输入电压标准（220-240V）的市电接口进行充电。"
   },
@@ -281,7 +331,9 @@
     "pt": "Para carregar, use uma tomada elétrica que atenda ao padrão de voltagem de entrada do produto (220–240 V)",
     "ja": "製品の入力電圧規格（220～240 V）に適合した電源コンセントを使用して充電してください",
     "en": "Use power outlet that meets product input voltage standard (220–240 V) to charge",
+    "it": "Usa una presa di corrente conforme allo standard di tensione in ingresso del prodotto (220–240 V) per la ricarica",
     "fr": "Utilisez une prise courant conforme à la tension d'entrée du produit (220–240 V) pour la recharge",
+    "pl": "Użyj do ładowania gniazda zasilającego zgodnego ze standardem napięcia wejściowego produktu (220–240 V)",
     "es": "Utilice una toma de corriente que cumpla con el voltaje de entrada estándar del producto (220-240 V) para cargar",
     "zh": "请更换符合产品输入电压标准（220-240V）的市电接口进行充电。"
   },
@@ -292,7 +344,9 @@
     "pt": "1. Remova os aparelhos que excedam a potência nominal (DJI Power 1000: 2.200 W; DJI Power 500: 1.000 W); 2. Pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e, em seguida, ligue novamente",
     "ja": "1．定格出力を超える機器は取り外してください（DJI Power 1000：2,200 W、DJI Power 500：1,000 W） 2．電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにしてください",
     "en": "1. Remove appliances that exceed rated power (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Press and hold power button to power off, wait 30 seconds, then power on again",
+    "it": "1. Rimuovi gli apparecchi che superano la potenza nominale (DJI Power 1000: 2,200 W; DJI Power 500: 1,000 W); 2. Tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi",
     "fr": "1. Retirez les appareils dont la puissance dépasse la puissance nominale (DJI Power 1000 : 2 200 W ; DJI Power 500 : 1 000 W) ; 2. Maintenez le bouton d’alimentation enfoncé pour éteindre, attendez 30 secondes, puis rallumez",
+    "pl": "1. Odłącz urządzenia, które przekraczają maksymalną moc znamionową (DJI Power 1000: 2 200 W; DJI Power 500: 1 000 W); 2. Naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, odczekaj 30 sekund i włącz ponownie",
     "es": "1. Retire los aparatos que superen la potencia nominal (DJI Power 1000: 2200 W; DJI Power 500: 1000 W). 2. Mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo",
     "zh": "1. 移除超过额定功率的用电器（DJI Power 1000：2200W；DJI Power 500：1000W）；2. 长按电源键关机，等待30秒后重新开机。"
   },
@@ -303,7 +357,9 @@
     "pt": "Erro detectado com o aparelho conectado à porta de saída CA. Substitua o aparelho e tente novamente.",
     "ja": "AC出力ポートに接続された機器でエラーが検出されました。機器を交換して、やり直してください",
     "en": "Error detected with appliance connected to AC output port. Replace appliance and try again",
+    "it": "Errore rilevato nell'apparecchio collegato alla porta di uscita AC. Sostituisci l'apparecchio e riprova",
     "fr": "Erreur détectée avec l’appareil connecté au port de sortie CA. Remplacez l’appareil et réessayez",
+    "pl": "Wykryto błąd urządzenia podłączonego do portu wyjściowego AC. Wymień urządzenie i spróbuj ponownie",
     "es": "Error detectado con el aparato conectado al puerto de salida de CA. Reemplace el aparato e inténtelo de nuevo",
     "zh": "交流输出接口用电器存在异常，请更换用电器尝试。"
   },
@@ -314,7 +370,9 @@
     "pt": "1. Aguarde o resfriamento da fonte de alimentação antes de retomar; 2. Se possível, coloque a fonte de alimentação em um local fresco e bem ventilado",
     "ja": "1．再開する前に、電源の温度が下がるまでお待ちください 2．可能であれば、電源を涼しく風通しの良い場所に設置してください",
     "en": "1. Wait for power supply to cool down before resuming; 2. If possible, place power supply in cool and well-ventilated area",
+    "it": "1. Attendi che l'alimentatore si raffreddi prima di riprendere; 2. Se possibile, posiziona l'alimentatore in un'area fresca e ben ventilata",
     "fr": "1. Attendez que l’alimentation refroidisse avant de reprendre ; 2. Si possible, placez l’alimentation dans un endroit frais et bien ventilé",
+    "pl": "1. Poczekaj, aż zasilacz ostygnie, zanim wznowisz pracę; 2. W miarę możliwości umieść zasilacz w chłodnym i dobrze wentylowanym miejscu",
     "es": "1. Espere a que la fuente de alimentación se enfríe antes de reanudar. 2. Si es posible, coloque la fuente de alimentación en un lugar fresco y bien ventilado",
     "zh": "1. 请等待电源降温后再恢复使用；2. 如条件允许，请将电源放置在阴凉通风处使用。"
   },
@@ -325,7 +383,9 @@
     "pt": "1. Remova todas as cargas, pressione e segure o botão liga/desliga para desligar, aguarde 30 segundos e ligue novamente; 2. Se o problema persistir, entre em contato com o Suporte DJI",
     "ja": "1. すべてのペイロードを取り外し、電源ボタンを長押しして電源をオフにし、30秒待ってから再度電源をオンにします 2. 問題が解決しない場合は、DJIサポートまでお問い合わせください",
     "en": "1. Remove all payloads, press and hold power button to power off, wait 30 seconds, then power on again; 2. If issue persists, contact DJI Support",
+    "it": "1. Rimuovi tutti i payload, tieni premuto il pulsante di accensione per spegnere, attendi 30 secondi, quindi riaccendi; 2. Se il problema persiste, contatta l'assistenza DJI",
     "fr": "1. Retirez toutes les charges utiles, appuyez longuement sur le bouton d’alimentation pour éteindre l’appareil, attendez 30 secondes, puis rallumez-le. 2. Si le problème persiste, contactez le service client DJI",
+    "pl": "1. Usuń wszystkie obciążenia, naciśnij i przytrzymaj przycisk zasilania, aby wyłączyć urządzenie, poczekaj 30 sekund i włącz ponownie; 2. Jeśli problem nadal występuje, skontaktuj się z pomocą techniczną DJI",
     "es": "1. Retire todas las cargas útiles, mantenga pulsado el botón de encendido para apagar el dispositivo, espere 30 segundos y luego vuelva a encenderlo. 2. Si el problema persiste, póngase en contacto con la asistencia técnica de DJI",
     "zh": "1. 移除所有负载，长按电源键关机，等待30秒后重新开机；2. 若多次尝试无法解决，请联系DJI技术支持。"
   },
@@ -336,7 +396,9 @@
     "pt": "Falha de hardware detectada. Entre em contato com o Suporte DJI",
     "ja": "ハードウェア障害が検出されました。DJIサポートまでお問い合わせください",
     "en": "Hardware failure detected. Contact DJI Support",
+    "it": "Rilevato guasto hardware. Contatta l'assistenza DJI",
     "fr": "Défaillance matérielle détectée. Contactez le service client DJI",
+    "pl": "Wykryto awarię sprzętu. Skontaktuj się z pomocą techniczną DJI",
     "es": "Fallo de hardware detectado. Póngase en contacto con la asistencia técnica de DJI",
     "zh": "产品硬件故障，请联系DJI技术支持。"
   },
@@ -347,7 +409,9 @@
     "pt": "1. Não é possível carregar pela rede elétrica. Use a rede elétrica padrão; 2. O dispositivo se recuperará automaticamente após a forma de onda da rede elétrica voltar ao normal",
     "ja": "1. 電力網経由で充電できません。標準の電力網を使用してください 2. 電力網の波形が正常に戻ると、機器は自動的に復旧します",
     "en": "1. Unable to charge via power grid. Use standard power grid; 2. Device will recover automatically after power grid waveform returns to normal",
+    "it": "1. Impossibile caricare tramite rete elettrica. Usa una rete elettrica standard; 2. Il dispositivo si ripristinerà automaticamente dopo che la forma d'onda della rete elettrica sarà tornata normale",
     "fr": "1. Impossible de charger via le réseau électrique. Utilisez un réseau électrique standard ; 2. L'appareil se rétablira automatiquement lorsque la forme d'onde du réseau électrique reviendra à la normale",
+    "pl": "1. Nie można ładować przez sieć energetyczną. Użyj standardowej sieci energetycznej; 2. Urządzenie powróci do normalnego stanu po przywróceniu prawidłowego przebiegu napięcia w sieci energetycznej",
     "es": "1. No se puede cargar a través de la red eléctrica. Utilice una red eléctrica estándar. 2. El dispositivo se recuperará automáticamente cuando la forma de onda de la red eléctrica vuelva a la normalidad",
     "zh": "1. 无法通过市电充电，请使用标准市电；2. 电网波形恢复正常后设备将自动恢复。"
   },
@@ -358,7 +422,9 @@
     "pt": "Aguarde o dispositivo aquecer. Se possível, utilize o dispositivo em ambiente entre -10° e 40° C.",
     "ja": "機器の温度が上がるまでお待ちください。可能であれば、−10℃〜40℃の環境で機器を使用してください",
     "en": "Wait for device to warm up. If possible, use device in environment between -10° and 40° C",
+    "it": "Attendi che il dispositivo si riscaldi. Se possibile, usa il dispositivo in un ambiente tra -10° e 40° C",
     "fr": "Veuillez attendre que l’appareil chauffe. Si possible, utilisez l’appareil dans un environnement compris entre -10 et 40° C",
+    "pl": "Poczekaj, aż urządzenie się nagrzeje. W miarę możliwości należy używać urządzenia w temperaturze od -10° do 40° C",
     "es": "Espere a que el dispositivo se caliente. Si es posible, utilice el dispositivo en un entorno entre –10 y 40 °C",
     "zh": "请等待机器升温恢复。如条件允许，请将机器放置在环境温度-10~40°C条件下使用。"
   },
@@ -369,7 +435,9 @@
     "pt": "Proteção contra alta temperatura do dispositivo",
     "ja": "機器高温保護",
     "en": "Device high-temperature protection",
+    "it": "Protezione alta temperatura del dispositivo",
     "fr": "Protection contre les hautes températures de l’appareil",
+    "pl": "Ochrona urządzenia przed wysoką temperaturą",
     "es": "Protección contra altas temperaturas del dispositivo",
     "zh": "设备高温保护"
   },
@@ -380,7 +448,9 @@
     "pt": "Proteção contra sobrecarga de saída",
     "ja": "出力過負荷保護",
     "en": "Output overload protection",
+    "it": "Protezione da sovraccarico in uscita",
     "fr": "Protection contre la surcharge de sortie",
+    "pl": "Ochrona przed przeciążeniem na wyjściu",
     "es": "Protección contra sobrecarga de salida",
     "zh": "输出过载保护"
   },
@@ -391,7 +461,9 @@
     "pt": "Proteção contra sobrecarga de carregamento",
     "ja": "充電過負荷保護",
     "en": "Charging overload protection",
+    "it": "Protezione da sovraccarico in ricarica",
     "fr": "Protection contre la surcharge lors de la charge",
+    "pl": "Ochrona przed przeciążeniem podczas ładowania",
     "es": "Protección contra sobrecarga de carga",
     "zh": "充电过载保护"
   },
@@ -402,7 +474,9 @@
     "pt": "Erro de comunicação entre a placa de controle principal e o módulo USB",
     "ja": "メインコントローラーボードとUSBモジュール間の通信エラー",
     "en": "Communication error between main controller board and USB module",
+    "it": "Errore di comunicazione tra scheda del controller principale e modulo USB",
     "fr": "Erreur de communication entre la carte de contrôleur principal et le module USB",
+    "pl": "Błąd komunikacji między główną płytą sterującą a modułem USB",
     "es": "Error de comunicación entre la placa del controlador principal y el módulo USB",
     "zh": "主控板与 USB 模块通讯异常"
   },
@@ -413,7 +487,9 @@
     "pt": "Erro de comunicação entre a placa de controle principal e o módulo SDC",
     "ja": "メインコントローラーボードとSDCモジュール間の通信エラー",
     "en": "Communication error between main controller board and SDC module",
+    "it": "Errore di comunicazione tra scheda del controller principale e modulo SDC",
     "fr": "Erreur de communication entre la carte de contrôleur principal et le module SDC",
+    "pl": "Błąd komunikacji między główną płytą sterującą a modułem SDC",
     "es": "Error de comunicación entre la placa del controlador principal y el módulo SDC",
     "zh": "主控板与 SDC 模块通讯异常"
   },
@@ -424,7 +500,9 @@
     "pt": "Erro de comunicação entre a placa de controle principal e o módulo inversor",
     "ja": "メインコントローラーボードとインバーターモジュール間の通信エラー",
     "en": "Communication error between main controller board and inverter module",
+    "it": "Errore di comunicazione tra scheda del controller principale e modulo inverter",
     "fr": "Erreur de communication entre la carte de contrôleur principal et le module onduleur",
+    "pl": "Błąd komunikacji między główną płytą sterującą a modułem falownika",
     "es": "Error de comunicación entre la placa del controlador principal y el módulo del inversor",
     "zh": "主控板与逆变器模块通讯异常"
   },
@@ -435,7 +513,9 @@
     "pt": "Erro de comunicação entre a placa de controle principal e o BMS",
     "ja": "メインコントローラーボードとBMS間の通信エラー",
     "en": "Communication error between main controller board and BMS",
+    "it": "Errore di comunicazione tra scheda del controller principale e BMS",
     "fr": "Erreur de communication entre la carte de contrôleur principal et le BMS",
+    "pl": "Błąd komunikacji między główną płytą sterującą a BMS",
     "es": "Error de comunicación entre la placa del controlador principal y BMS",
     "zh": "主控板与 BMS 通讯异常"
   },
@@ -446,7 +526,9 @@
     "pt": "Velocidade anormal do ventilador de resfriamento",
     "ja": "冷却ファンの速度が異常です",
     "en": "Abnormal cooling fan speed",
+    "it": "Velocità ventola di raffreddamento anomala",
     "fr": "Vitesse anormale du ventilateur de refroidissement",
+    "pl": "Nieprawidłowa prędkość wentylatora chłodzącego",
     "es": "Velocidad anómala del ventilador de refrigeración",
     "zh": "风扇转速异常"
   },
@@ -457,7 +539,9 @@
     "pt": "Erro de saída USB-C",
     "ja": "USB-C出力エラー",
     "en": "USB-C output error",
+    "it": "Errore output USB-C",
     "fr": "Erreur de sortie USB-C",
+    "pl": "Błąd wyjścia USB-C",
     "es": "Error de salida USB-C",
     "zh": "USB-C输出异常"
   },
@@ -468,7 +552,9 @@
     "pt": "Erro de saída USB-A",
     "ja": "USB-A出力エラー",
     "en": "USB-A output error",
+    "it": "Errore output USB-A",
     "fr": "Erreur de sortie USB-A",
+    "pl": "Błąd wyjścia USB-A",
     "es": "Error de salida USB-A",
     "zh": "USB-A输出异常"
   },
@@ -479,7 +565,9 @@
     "pt": "Cabo de carregamento incompatível",
     "ja": "充電ケーブルに互換性がありません",
     "en": "Charging cable incompatible",
+    "it": "Cavo di ricarica incompatibile",
     "fr": "Câble de charge incompatible",
+    "pl": "Niekompatybilny kabel ładujący",
     "es": "Cable de carga incompatible",
     "zh": "充电线规格不适配"
   },
@@ -490,7 +578,9 @@
     "pt": "Erro de versão do software",
     "ja": "ソフトウェアバージョンエラー",
     "en": "Software version error",
+    "it": "Errore versione software",
     "fr": "Erreur de version logicielle",
+    "pl": "Błąd wersji oprogramowania",
     "es": "Error de versión de software",
     "zh": "软件版本错误"
   },
@@ -501,7 +591,9 @@
     "pt": "Erro na versão do software do acessório SDC",
     "ja": "SDCアクセサリーのソフトウェアバージョンエラー",
     "en": "SDC accessory software version error",
+    "it": "Errore versione software accessorio SDC",
     "fr": "Erreur de version logicielle de l’accessoire SDC",
+    "pl": "Błąd wersji oprogramowania akcesorium SDC",
     "es": "Error de versión de software del accesorio SDC",
     "zh": "SDC 配件软件版本错误"
   },
@@ -512,7 +604,9 @@
     "pt": "Erro na versão do software BMS",
     "ja": "BMSソフトウェアバージョンエラー",
     "en": "BMS software version error",
+    "it": "Errore versione software BMS",
     "fr": "Erreur de version logicielle du BMS",
+    "pl": "Błąd wersji oprogramowania BMS",
     "es": "Error de versión del software BMS",
     "zh": "BMS 软件版本错误"
   },
@@ -523,7 +617,9 @@
     "pt": "Suspeita de queda de energia. Verifique o fornecimento de energia da residência",
     "ja": "停電の可能性があります。ご自宅の電源供給をご確認ください",
     "en": "Power outage suspected. Check home power supply",
+    "it": "Sospetta interruzione di corrente. Controlla l'alimentazione domestica",
     "fr": "Coupure de courant suspectée. Vérifiez l’alimentation électrique de votre logement",
+    "pl": "Podejrzenie przerwy w zasilaniu. Sprawdź zasilanie sieci domowej",
     "es": "Se sospecha un corte de suministro eléctrico. Compruebe la fuente de alimentación de su hogar",
     "zh": "疑似停电，请检查家庭电网"
   },
@@ -534,7 +630,9 @@
     "pt": "Bateria do dispositivo fraca. Carregue imediatamente.",
     "ja": "機器のバッテリー残量が低下しています。速やかに充電してください",
     "en": "Device battery low. Charge promptly",
+    "it": "Batteria del dispositivo scarica. Carica tempestivamente",
     "fr": "Batterie de l’appareil faible. Veuillez recharger rapidement",
+    "pl": "Niski poziom naładowania akumulatora urządzenia. Naładuj jak najszybciej",
     "es": "La batería del dispositivo es baja. Cárguela de inmediato",
     "zh": "设备电量低，请及时充电"
   },
@@ -545,7 +643,9 @@
     "pt": "A potência da carga útil oscila significativamente",
     "ja": "ペイロード電力が大きく変動しています",
     "en": "Payload power fluctuates significantly",
+    "it": "L'alimentazione del payload oscilla in modo significativo",
     "fr": "La puissance de la charge utile fluctue de manière significative",
+    "pl": "Moc obciążenia ulega znacznym wahaniom",
     "es": "La potencia de la carga útil fluctúa significativamente",
     "zh": "负载功率波动剧烈"
   },
@@ -556,7 +656,9 @@
     "pt": "Bipe de bateria baixa...",
     "ja": "バッテリー残量低下の警告音が鳴っています…",
     "en": "Low battery beeping...",
+    "it": "Avviso acustico batteria scarica...",
     "fr": "Bip de batterie faible...",
+    "pl": "Sygnał dźwiękowy ostrzegający o niskim poziomie naładowania akumulatora...",
     "es": "Pitido de batería baja…",
     "zh": "低电量蜂鸣告警中"
   },
@@ -567,7 +669,9 @@
     "pt": "Potência de saída reduzida. Carregue imediatamente",
     "ja": "出力が低下しました。速やかに充電してください",
     "en": "Output power decreased. Charge promptly",
+    "it": "Potenza in uscita ridotta. Ricarica tempestivamente",
     "fr": "La puissance de sortie a diminué. Veuillez recharger rapidement",
+    "pl": "Zmniejszona moc wyjściowa. Naładuj niezwłocznie",
     "es": "La potencia de salida ha disminuido. Cargue de inmediato",
     "zh": "输出功率下降，请及时充电"
   },
@@ -578,7 +682,9 @@
     "pt": "Desconectado da rede elétrica. Modo de Baixo Consumo pausado",
     "ja": "電力網から切断されました。低電力モードが一時停止しました",
     "en": "Disconnected from power grid. Low Power mode paused",
+    "it": "Disconnesso dalla rete elettrica. Modalità Low Power in pausa",
     "fr": "Déconnecté du réseau électrique. Le mode basse consommation en pause",
+    "pl": "Odłączono od sieci energetycznej. Tryb niskiego poboru mocy wstrzymany",
     "es": "Desconectado de la red eléctrica. Modo de bajo consumo pausado",
     "zh": "与电网断开连接，节能模式暂停"
   },
@@ -589,7 +695,9 @@
     "pt": "O modo de baixo consumo pode ser restaurado",
     "ja": "低電力モードを復元できます",
     "en": "Low Power mode can be restored",
+    "it": "La modalità Low Power può essere ripristinata",
     "fr": "Le mode basse consommation peut être restauré",
+    "pl": "Tryb niskiego poboru mocy można przywrócić",
     "es": "El modo de bajo consumo se puede restaurar",
     "zh": "检测到可重新恢复节能模式"
   },
@@ -600,7 +708,9 @@
     "pt": "Proteção contra sobretensão na entrada CA",
     "ja": "AC入力過電圧保護",
     "en": "AC input overvoltage protection",
+    "it": "Protezione da sovratensione ingresso AC",
     "fr": "Protection contre la surtension d'entrée CA",
+    "pl": "Ochrona przed przepięciem wejścia AC",
     "es": "Protección contra sobretensión de entrada de CA",
     "zh": "AC 输入过压保护"
   },
@@ -611,7 +721,9 @@
     "pt": "Proteção contra subtensão de entrada CA",
     "ja": "AC入力低電圧保護",
     "en": "AC input undervoltage protection",
+    "it": "Protezione da sottotensione ingresso AC",
     "fr": "Protection contre la sous-tension d'entrée CA",
+    "pl": "Ochrona przed niskim napięciem wejściowym AC",
     "es": "Protección contra voltaje insuficiente de entrada de CA",
     "zh": "AC 输入欠压保护"
   },
@@ -622,7 +734,9 @@
     "pt": "Proteção contra sobrecarga de entrada CA",
     "ja": "AC入力過負荷保護",
     "en": "AC input overload protection",
+    "it": "Protezione da sovraccarico ingresso AC",
     "fr": "Protection contre la surcharge d’entrée CA",
+    "pl": "Zabezpieczenie przed przeciążeniem wejścia AC",
     "es": "Protección contra sobrecarga de entrada de CA",
     "zh": "AC 输入过载保护"
   },
@@ -633,7 +747,9 @@
     "pt": "Proteção contra frequência excessiva na entrada CA",
     "ja": "AC入力過周波数保護",
     "en": "AC input over-frequency protection",
+    "it": "Protezione da sovrafrequenza ingresso AC",
     "fr": "Protection contre la surfréquence d’entrée CA",
+    "pl": "Zabezpieczenie przed przekroczeniem częstotliwości wejścia AC",
     "es": "Protección contra frecuencia excesiva de entrada de CA",
     "zh": "AC 输入频率过高保护"
   },
@@ -644,7 +760,9 @@
     "pt": "Proteção contra subfrequência da entrada CA",
     "ja": "AC入力低周波数保護",
     "en": "AC input under-frequency protection",
+    "it": "Protezione da sottofrequenza ingresso AC",
     "fr": "Protection contre la sous-fréquence d'entrée CA",
+    "pl": "Zabezpieczenie przed zbyt niską częstotliwością wejścia AC",
     "es": "Protección contra frecuencia baja de entrada de CA",
     "zh": "AC 输入频率过低保护"
   },
@@ -655,7 +773,9 @@
     "pt": "Proteção contra sobrecarga na saída CA",
     "ja": "AC出力過負荷保護",
     "en": "AC output overload protection",
+    "it": "Protezione da sovraccarico uscita AC",
     "fr": "Protection contre la surcharge de sortie CA",
+    "pl": "Zabezpieczenie przed przeciążeniem wyjścia AC",
     "es": "Protección contra sobrecarga de salida de CA",
     "zh": "AC 输出过载保护"
   },
@@ -666,7 +786,9 @@
     "pt": "Proteção contra curto-circuito na saída CA",
     "ja": "AC出力短絡保護",
     "en": "AC output short circuit protection",
+    "it": "Protezione da cortocircuito uscita AC",
     "fr": "Protection contre le court-circuit de sortie CA",
+    "pl": "Ochrona przed zwarciem wyjścia AC",
     "es": "Protección contra cortocircuitos de salida de CA",
     "zh": "AC 输出短路保护"
   },
@@ -677,7 +799,9 @@
     "pt": "Proteção contra alta temperatura do dispositivo",
     "ja": "機器高温保護",
     "en": "Device high-temperature protection",
+    "it": "Protezione alta temperatura del dispositivo",
     "fr": "Protection contre les hautes températures de l’appareil",
+    "pl": "Ochrona urządzenia przed wysoką temperaturą",
     "es": "Protección contra altas temperaturas del dispositivo",
     "zh": "设备高温保护"
   },
@@ -688,7 +812,9 @@
     "pt": "Proteção contra erro do inversor",
     "ja": "インバーターエラー保護",
     "en": "Inverter error protection",
+    "it": "Protezione da errore dell'inverter",
     "fr": "Protection contre les erreurs de l’onduleur",
+    "pl": "Ochrona przed awarią falownika",
     "es": "Protección contra errores del inversor",
     "zh": "逆变器异常保护"
   },
@@ -699,7 +825,9 @@
     "pt": "Falha de hardware",
     "ja": "ハードウェア障害",
     "en": "Hardware failure",
+    "it": "Guasto hardware",
     "fr": "Défaillance matérielle",
+    "pl": "Awaria sprzętu",
     "es": "Fallo de hardware",
     "zh": "硬件故障"
   },
@@ -710,7 +838,9 @@
     "pt": "Não foi possível carregar. Oscilação na rede elétrica",
     "ja": "充電できません。電力網が変動しています",
     "en": "Unable to charge. Power grid fluctuation",
+    "it": "Impossibile ricaricare. Fluttuazione della rete elettrica",
     "fr": "Impossible de charger. Fluctuation du réseau électrique",
+    "pl": "Nie można naładować. Niestabilność sieci energetycznej",
     "es": "No se puede cargar. Fluctuación en la red eléctrica",
     "zh": "电网波动，无法充电"
   },
@@ -721,7 +851,9 @@
     "pt": "Proteção de baixa temperatura do dispositivo",
     "ja": "機器低温保護",
     "en": "Device low-temperature protection",
+    "it": "Protezione a bassa temperatura del dispositivo",
     "fr": "Protection contre les basses températures de l’appareil",
+    "pl": "Ochrona urządzenia przed niską temperaturą",
     "es": "Protección contra bajas temperaturas del dispositivo",
     "zh": "设备低温保护"
   }
